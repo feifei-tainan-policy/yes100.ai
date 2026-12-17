@@ -1,0 +1,80 @@
+name: Sync Yes100 Films
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: yes100-films-main
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main' && github.repository == 'feifei-tainan-policy/yes100.ai'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Check published site and stage only validated changes
+        run: python3 -I -B .github/yes100/sync.py
+      - name: Publish changes to main
+        id: commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Sync published Yes100 Films website'
+            # A concurrent update to another site must win. Retry on the next run.
+            git push origin HEAD:main
+            echo 'updated=true' >> "$GITHUB_OUTPUT"
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Request and verify the Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_SHA: ${{ steps.commit.outputs.sha }}
+          UPDATED: ${{ steps.commit.outputs.updated }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/pages/builds"
+          # A push made with GITHUB_TOKEN does not itself trigger branch-based Pages.
+          # Also recover a missed build on the next tick. Manual runs test the full pipeline.
+          if [[ "$GITHUB_EVENT_NAME" == schedule && "$UPDATED" != true ]]; then
+            if [[ "$(git log -1 --format=%s)" != 'Sync published Yes100 Films website' ]]; then
+              echo 'No changes to publish.'
+              exit 0
+            fi
+            if [[ "$(gh api "$endpoint/latest" --jq '.commit + ":" + .status')" == "$HEAD_SHA:built" ]]; then
+              echo 'Latest sync is already published.'
+              exit 0
+            fi
+          fi
+          gh api --method POST "$endpoint" --jq .status
+          for i in {1..32}; do
+            sleep 7
+            result=$(gh api "$endpoint/latest" --jq '.commit + ":" + .status')
+            echo "$result"
+            if [[ "$result" == "$HEAD_SHA:built" ]]; then
+              echo 'GitHub Pages built the expected revision.'
+              exit 0
+            fi
+            if [[ "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" != "$HEAD_SHA" ]]; then
+              echo 'A newer main commit includes this revision. Checking the current site.'
+              python3 -I -B .github/yes100/verify.py
+              exit 0
+            fi
+          done
+          echo '::error::Did not observe the expected GitHub Pages build.'
+          exit 1
+      - name: Check the public homepage and preserved entry points
+        if: steps.commit.outputs.updated == 'true' || github.event_name == 'workflow_dispatch'
+        run: python3 -I -B .github/yes100/verify.py

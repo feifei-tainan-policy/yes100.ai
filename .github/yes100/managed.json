@@ -1,0 +1,328 @@
+{
+  "Yes100-EN.pdf": {
+    "etag": "\"15dee392ccf9b2b1965f148418ad04ec\"",
+    "sha256": "a1ba2f997051b81ba1b635e5aefda9a25d8794ac6e0bffb45026a1f2f1b9df87"
+  },
+  "Yes100-TW.pdf": {
+    "etag": "\"8ffc441e8c006f31e5e7f95a86f655c3\"",
+    "sha256": "67ccdf1664a7bcaae2bf948ceab510a056fd973754dbc76c92d0baebcbe0edca"
+  },
+  "about/index.html": {
+    "sha256": "f74cf449dd9643fdb6f639b807104ccabfa1d8cf6192881ee6ee1fbcd7201121"
+  },
+  "display.ttf": {
+    "etag": "\"4f161e0f019368284b3541c7aba34952\"",
+    "sha256": "8cc3643535edf039aa5d95440a8542735e9197e4f4b8d9303e980fefbf5ab616"
+  },
+  "en/about/index.html": {
+    "sha256": "fe5b34721fadacdd29c317108b44d661aa6129703e51c96e52fd4ab8f06380c8"
+  },
+  "en/index.html": {
+    "sha256": "26692fb3fd5697615923faffa9c834e71620354d1bbefb789f5493869e38d332"
+  },
+  "en/services/brand/index.html": {
+    "sha256": "3f6aac11e68732b1956f2c86cbf872ab168a1f9d3ed43c1794ba1fb5cc9514e1"
+  },
+  "en/services/music/index.html": {
+    "sha256": "d7e156d9271d2d4908e0a13268176dd76f1c072784e5c91da97c6c3679b826c3"
+  },
+  "en/services/public/index.html": {
+    "sha256": "df0d25a3b7deae9a480e4dc2b86b92a6babb836f6cc65a742a3667ddba6d4447"
+  },
+  "en/services/social/index.html": {
+    "sha256": "e79858fcb927f4f1798113688fc8916e9d0ce56531c18acacb3a425cdf8917c6"
+  },
+  "en/services/technology/index.html": {
+    "sha256": "67c30370c749a183a1856e086a0d0df74b202d59c940e2a64f48ea309dd5d05c"
+  },
+  "en/work/arena/index.html": {
+    "sha256": "c4b57d0d3bb4d80e05f52a726256cd8e99061777e3691bfcf5d0f3c9eab5db77"
+  },
+  "en/work/caotun-boyz/index.html": {
+    "sha256": "5ca381631500aa81064ffef9f70879b5cc676fcb3d310ba390c063111527a162"
+  },
+  "en/work/chicken-battle/index.html": {
+    "sha256": "319f3f359fb134179726d6daafb0aaea4c5a36e19374461a8e51a0eb4ec3f932"
+  },
+  "en/work/dacome/index.html": {
+    "sha256": "9de97b82c02e016095168a35005ea4b6947fe45e115203888fd9accaf41395a9"
+  },
+  "en/work/fei-bike/index.html": {
+    "sha256": "1c2fb793884a94bfc7e7b52267453e4a9d857d7bb8fedb3a3268ade11bcd8f78"
+  },
+  "en/work/guandu/index.html": {
+    "sha256": "be3a066bf04887d67f9f72eb2aef84db0f8001590b424cbbb94892e6a5530c3b"
+  },
+  "en/work/hip-hop-never-dies/index.html": {
+    "sha256": "270b17081544eb02a4cdc8deacf11d08e9c8cbe1df3b367a2dc62663c7557aae"
+  },
+  "en/work/hotai/index.html": {
+    "sha256": "29088bde1e957ab676bbe430e2b8e0413c7420f09956e48c9cde80dfc85f5afd"
+  },
+  "en/work/island/index.html": {
+    "sha256": "d3ceae4b841cf1197d6d40ed313fffcc8a20379fdd31a8e1daf572daa0d0672e"
+  },
+  "en/work/moon-session/index.html": {
+    "sha256": "70adfbeb1606b8942c0d83218087efe17da042df78c452cba2143abea5648c50"
+  },
+  "en/work/rap-battle/index.html": {
+    "sha256": "01ff46092ddcdd45f32418b38d4209a3a57f6907772a7122bbc3a925036bf61d"
+  },
+  "en/work/star-avenue/index.html": {
+    "sha256": "1545e870dadddf6c1792c4c360d51960ac3f4982df91aa16b0c9d0e888828064"
+  },
+  "en/work/strawberry-generation/index.html": {
+    "sha256": "1ecd2e7446585d1d74b67f2f99f56d1d9e6d9525c86386ec7d1f271c87207bc3"
+  },
+  "en/work/tainan-hq-tour/index.html": {
+    "sha256": "36f31759f16409154d030eb85b01217f4906df9c2d908f480a29382f99bf53a0"
+  },
+  "en/work/tainan/index.html": {
+    "sha256": "d204a76004d59c337509a564f1a17b9402e38ee4309ca97765450666f04c5928"
+  },
+  "en/works/index.html": {
+    "sha256": "71d17dc1cb91273c4f1bd131eb40b5df4b364fb84a3e7f8870c64cc5fecda346"
+  },
+  "fei-bike.png": {
+    "etag": "\"b39351cba855cd9b9abb7707ed45ddc2\"",
+    "sha256": "728836d79fb34b40a8004d598caf64b28c230380d4794f846c209f578bcdd396"
+  },
+  "hotai/coast.jpg": {
+    "etag": "\"67010f8e95e112af535dbe3e41a23713\"",
+    "sha256": "90525280ab0419fbab277d79531a6678f9601c38fdc4c9dee11d1ae43fce2456"
+  },
+  "hotai/family.jpg": {
+    "etag": "\"55c72fc87891a8bd4a2487c62a0ad57d\"",
+    "sha256": "58cc1306dd7ca9f2ffce171b9f261b652bddd482d16ec6bd7161935fbea4f79e"
+  },
+  "hotai/pets.jpg": {
+    "etag": "\"4b3db9f6507079100d71c7b858cb4b72\"",
+    "sha256": "38f883475b8835965276c42f922043e7c7902936fc2661c354540d1ce8d2ebc0"
+  },
+  "index.html": {
+    "sha256": "2d1eab4176f6ec0a4ad576abc3377fb4dc005178556d746f7c5ae6b040836c47"
+  },
+  "island.png": {
+    "etag": "\"574b1a3bed7d213a60151c4bc55c105f\"",
+    "sha256": "54f6d6395a0bf510944c89efa085bbf4be133ae6929af0aaecadad3b62a5aeea"
+  },
+  "logo.webp": {
+    "etag": "\"3ed5826212a738c04a713847ae71b511\"",
+    "sha256": "972096d0c88a2f9d223a6776d1d2f72f520e0370922d6096361e8ad12fae8b0b"
+  },
+  "looks/moonlight.webp": {
+    "etag": "\"7bee70a74c12cee7af2c99062a0f9ed2\"",
+    "sha256": "96d3419ea0f51abeb9b413a3ea627d8e793fb18957312e38b63adbb2c0d3a12d"
+  },
+  "manrope.ttf": {
+    "etag": "\"cd1bd32b69639681654dcc14e3aa825d\"",
+    "sha256": "1aa6a8d840deeb213d11de2060e4b736b5c2037ec024a9b2708cf62a0e773661"
+  },
+  "reels/DSuccZYEffB.jpg": {
+    "etag": "\"a08542ed58933163a60b86fc31eab45c\"",
+    "sha256": "b79262600abf344a7de7ba7b15af5efccb8978c52dd02a2180b11c0db0dad641"
+  },
+  "reels/DT28jqoj4lN.jpg": {
+    "etag": "\"3f1b1f594f4b2c221986ec8623e9f975\"",
+    "sha256": "fe7aa2455e9767f759226570d85e34585d703e9f149aa8a458a5994e3c053633"
+  },
+  "reels/DTo54tUEWWl.jpg": {
+    "etag": "\"dc7dfa16ae24734bd68361608e1713d5\"",
+    "sha256": "197b8001189c75b9214f9fec87971c9f8253e50f5b871d6675ef9f4a4c5247b7"
+  },
+  "reels/DZzpcKnstXf.jpg": {
+    "etag": "\"3ed7cd4f61dcdc0b074193773bbb524f\"",
+    "sha256": "703c107ee0d32f533dd098c6a5fd679f95495e93c2772b2702ae65a7b937c1d4"
+  },
+  "robots.txt": {
+    "sha256": "d412a03b503bc84827f5491e075cd7061e8eb7bdb91a6738ef5bf4db354ef41a"
+  },
+  "services/brand/index.html": {
+    "sha256": "d949274de7d83b546c17b7c35edc0b71d6d9d6ca00e0d716a0c39c950ee265f0"
+  },
+  "services/music/index.html": {
+    "sha256": "3a7441fdc4ce2209dfddaa28c1bf936511966a5f4db60b6f1c7203a88f8b6b16"
+  },
+  "services/public/index.html": {
+    "sha256": "e4f46ded990906d2c0eab002a7ba0bc2cbc9956bcabbe936687cbdf99f499cc5"
+  },
+  "services/social/index.html": {
+    "sha256": "2c247ee40844cd92a54e54fc7728f79fd793b66a55f3efff858b35b1b1e5ab7b"
+  },
+  "services/technology/index.html": {
+    "sha256": "60a1f26fa48a92b680bf77015449721d7ead8dad65afe342762bb14aa9cf9380"
+  },
+  "shows/1-NYYPKji-c.jpg": {
+    "etag": "\"59caec3d42b53aaa58f0c71062509dc8\"",
+    "sha256": "87e8666d7db08c38e99ae668be7202cce314d1dd4127e07d040bd5b4c526398a"
+  },
+  "shows/EBwWsmVmuaA.jpg": {
+    "etag": "\"7f1b304b9c5cab0bc14e1c32acefd301\"",
+    "sha256": "eaf2da702824b46792cca79c2f8a4461874f864f5f9726ee8167103f326b36af"
+  },
+  "shows/LWougge0AEY.jpg": {
+    "etag": "\"f63b7f592b7ccec3cd5f00f456575bc4\"",
+    "sha256": "780719c90245bc35a8d3cd6055d644920f685994db84b55b91c1ac974d4dd60d"
+  },
+  "shows/XZYNfWPot9E.jpg": {
+    "etag": "\"a9f0c79949645d6db5fdc474791f2a24\"",
+    "sha256": "6f365eb468b5e376eb1d778b31ea4b2db34768a4e704a255e57ebdcb9805720a"
+  },
+  "shows/YUI5NIIVdZo.jpg": {
+    "etag": "\"459abe95ce088699e802be34f0f0343b\"",
+    "sha256": "7e6da04ad09e00303682fe28998617149dbd4206c8d0d0fa408f0848b6592d37"
+  },
+  "shows/t5mTCtZ0Fes.jpg": {
+    "etag": "\"4972ff328cf571c763f5073e3a0a886b\"",
+    "sha256": "009736d1aa39f4aeb670926e9f5b8767c3ec5bd940ec69bce188e36c081bfa07"
+  },
+  "site.js": {
+    "sha256": "b243156073d367c9a017cbc7bf1453899d660f7c7f8aeebfe97d2756c9eecad9"
+  },
+  "sitemap.xml": {
+    "sha256": "40978dcd917189541130d4f1648b419c2697195cb2dc7a57884e9442f0c453ce"
+  },
+  "song.ttf": {
+    "etag": "\"ef4e84de4d1029c8b6cdaedefa2133aa\"",
+    "sha256": "ac43fc13fa01b36af4fe0f5f0d08db8e78f557f5afebe3634ba59e9f7206c74a"
+  },
+  "stills/dk1.webp": {
+    "etag": "\"dc02414e76df98630f9c7b4c6dd659ad\"",
+    "sha256": "b678244d17f56df1d9cef55967e1a72774672873ebd1a05a13d38ee364bd22c2"
+  },
+  "stills/dk2.webp": {
+    "etag": "\"8380664f0166810b2a1595eec23012bc\"",
+    "sha256": "aa0a037c212f78d73ebffc818e68ee1f6403287d5dc239200a5f9895720ea04b"
+  },
+  "stills/dkdefault.webp": {
+    "etag": "\"5744b61b6041dd579f7a39fe6e30bb5e\"",
+    "sha256": "83961fd8cf4a685c2be2965e963a84079f292dec4a0d3fa322e5f0d7b69fada7"
+  },
+  "stills/hero2.webp": {
+    "etag": "\"57249b48ca60703ff19ac38707a6d5ba\"",
+    "sha256": "8ac0cef45038163356e8932c6d55b162684df30421b79564262b5e4a07170b2a"
+  },
+  "stills/hero3.webp": {
+    "etag": "\"058812ba9a7b8d7968726fcbf2d0ee88\"",
+    "sha256": "62ec80a399130b9c92213ce1f5895995fb96ca0b60edb1b4226b6f5b6aaeeb68"
+  },
+  "stills/hip1.webp": {
+    "etag": "\"bef16e21b5cad3b233cc5b2d53f20213\"",
+    "sha256": "242a49f8c0a5047d4309d2988930bd1398e816ba7516739800929e8560845ebf"
+  },
+  "stills/hip2.webp": {
+    "etag": "\"20652f1c278e86335e27348cef806743\"",
+    "sha256": "a71e43b71586d87d90cb8891e66e0a9bdaa91ff2a0e085d3d5dfda74ad6f7790"
+  },
+  "stills/hip3.webp": {
+    "etag": "\"629426419294a6e5ccc54cc252b3ebe2\"",
+    "sha256": "cda4b03f0074e1f327557242e2999dc57751ca036ffc83906f4e4023c860e8bf"
+  },
+  "stills/hq1.webp": {
+    "etag": "\"8c5c8c9dbb1bd32b4a231c196d40ae85\"",
+    "sha256": "eb6b8c24dce111b37da6bedc1f2cea6af8e18e220ef9dd9c93f8128b87ebdd4b"
+  },
+  "stills/hq2.webp": {
+    "etag": "\"9729e922a99860d0f5184a582c7dfe7b\"",
+    "sha256": "c8cd30beb0f851e64bcf28f9a012161d805082f704c4f27bbd02f97de1ffa8e9"
+  },
+  "stills/hq3.webp": {
+    "etag": "\"d3f2c4a2a2941cecbec7e168abcfd093\"",
+    "sha256": "2724417618fb47b6f2879d97dc5c7f55585e75760fac4680f68227beca7bc93f"
+  },
+  "stills/moon1.webp": {
+    "etag": "\"1c5e3af0a5707126427393fcf04a29ad\"",
+    "sha256": "4e2d451a3587b661766b3027622e3b20749b0eceef0ab1e5a2913af7577da629"
+  },
+  "stills/moon3.webp": {
+    "etag": "\"c57c30b1ac655ba26ab6282d34f3274b\"",
+    "sha256": "fb0b83c65ff89f996aa57471e407020001c14c04049b75379d05df9c0026892a"
+  },
+  "stills/mv1.webp": {
+    "etag": "\"2474f34c2d6f48fec7e80b8ba0d67e73\"",
+    "sha256": "30e205e5ab2466506b279d05863ce563665545bedee4f12076aa21a6faa0d110"
+  },
+  "stills/mv2.webp": {
+    "etag": "\"8db1bac49b265ac20aee1887f7df5681\"",
+    "sha256": "6c49ef94240451780cfe412fda19b6549d8333f45c43bba0bfb245b066ee2d43"
+  },
+  "stills/mv3.webp": {
+    "etag": "\"3b271cd8bbc06d343563ec0c804b976e\"",
+    "sha256": "fa3bffda54ac90f45e5d28a24f279993f22d43d23534328e9e97b83dd5282591"
+  },
+  "stills/sea1.webp": {
+    "etag": "\"46feb79724f24aac9d167638a9af87a1\"",
+    "sha256": "a9c185e1a569ff1d22b965284406b4a4b4b81d488a76775e63d0cb0e82186041"
+  },
+  "stills/sea2.webp": {
+    "etag": "\"99ad04928600118f379752a965d201d0\"",
+    "sha256": "3329c6544f53d0980053e40750ecf31b4913896b047e46d484b7d3222b0fad2f"
+  },
+  "stills/seadefault.webp": {
+    "etag": "\"0ff6626e8916016c12bd1d8616c3a523\"",
+    "sha256": "3a7d7d7e42e294e2fda6bbcfbaf9c7c1e872bd901a355ad40aaa455b561fc6c1"
+  },
+  "stills/tainan1.webp": {
+    "etag": "\"acf1f9974915e7a7deb6152ad0667f55\"",
+    "sha256": "85ca9727e61a737f990c1659f9a071fa61a89b115741afe3992c1939d6cfb935"
+  },
+  "stills/tainan2.webp": {
+    "etag": "\"896e2f5a09b0d7350cff83ad8cf70f5e\"",
+    "sha256": "6d23b4318d63dda317300c3de4a095acaf57a8f65f2f18ad30fc18feabc6b876"
+  },
+  "stills/tainan3.webp": {
+    "etag": "\"d0bbe6e56aac87a646437558e157a6bd\"",
+    "sha256": "03fa7bb2e8eaea10b369e0339b08280623994c6f5e51f40563ebeef7dfd79a87"
+  },
+  "style.css": {
+    "sha256": "fe0d6b5f47a0fede903ec2794f204203c624c474a172e1349c49718c3eae84bc"
+  },
+  "work/arena/index.html": {
+    "sha256": "5eb5ded0838d89ae709c46d95d533995c73fce2df3c30127711b043453489e3f"
+  },
+  "work/caotun-boyz/index.html": {
+    "sha256": "82dc5e13680b2c78ac9c9a1a5e31b4fd8703965dc3cc93ad0a74bba740bed95d"
+  },
+  "work/chicken-battle/index.html": {
+    "sha256": "1f87ebc905e84385d0b922b698d3e26dd5334a7aeac20c58309eb66ee84d1a19"
+  },
+  "work/dacome/index.html": {
+    "sha256": "9f98328c2d5406a86965622d205da9f03b8ac87eed7c7d1fb591ef68dbf363af"
+  },
+  "work/fei-bike/index.html": {
+    "sha256": "07bd75d48a58d05581300183377c16bc1685be577191732266cba43f23eb7a48"
+  },
+  "work/guandu/index.html": {
+    "sha256": "ea85a6eaac67872fa74b4a493a96cb6f2a9364c338f8de05cb995b48de1792e8"
+  },
+  "work/hip-hop-never-dies/index.html": {
+    "sha256": "ad0e38dbe02fca4ee81d07e93a339735d990dc2749329873c988925fdeba823c"
+  },
+  "work/hotai/index.html": {
+    "sha256": "1f3e5572f62ed8664d0c9e20c3c6413e2a5f0780f98318172cb2b8dd99c6b24c"
+  },
+  "work/island/index.html": {
+    "sha256": "f3463da95a66d13d8d71602f7f27e257e3b8ba9ed4e4b81c884eb230f83df771"
+  },
+  "work/moon-session/index.html": {
+    "sha256": "74a9455fbcff84cf013d387bb4ed20771c518373bab8d671280ceda24023fa73"
+  },
+  "work/rap-battle/index.html": {
+    "sha256": "a8a7d8b01b196b17ad909cebdc55cf35a183954193fa0ab9710bd4b9637fdc79"
+  },
+  "work/star-avenue/index.html": {
+    "sha256": "78d2669d05d0cb6b7db70a95219386b617ea3af41a0e410ff10405e448666b64"
+  },
+  "work/strawberry-generation/index.html": {
+    "sha256": "d869e0ffa9886c41ea59c98f6d9af79c52533f3ab2e74a7f4672d506569bfba1"
+  },
+  "work/tainan-hq-tour/index.html": {
+    "sha256": "dbb818c18befdf9844c2256ddf944ec39cc24084c5db272744970d816fd984d3"
+  },
+  "work/tainan/index.html": {
+    "sha256": "fd5c4bbe7541faa1e36f81e43c0c937f4505ec0343c84fecc23e2ce717e97973"
+  },
+  "works/index.html": {
+    "sha256": "19b1c11f8a4b98cf6f534348b2ea2ba8b27027badf2e054f64a771d4e49278e8"
+  }
+}
