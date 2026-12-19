@@ -40,6 +40,16 @@ if($('.hero')){
  const interests={ads:['品牌廣告','Brand campaign'],live:['實拍與紀實','Live action'],ai:['AI 寫實影像與特效','AI cinema and VFX'],mv:['MV 動態與後製','Music video post'],originals:['原創節目與 IP','Originals and IP'],systems:['AI 系統與互動科技','Interactive technology']}
  const interest=slug.get('interest')
  if(!ref&&Object.hasOwn(interests,interest))$('textarea').value=(en?'Project type — ':'合作方向　')+interests[interest][Number(en)]+'\n'
+ if(slug.get('plan')==='film'&&!ref){
+  $('#procurement').open=true
+  $('textarea').value=en?'Project objective — \nAudience — \nMain film duration — \nSocial cutdowns — \nContact — ':'影片目標　\n主要觀眾　\n主片長度　\n短版需求　\n聯絡窗口　'
+ }
+ const study=slug.get('study'),studyBriefs=JSON.parse(form.dataset.studies||'{}')
+ if(!ref&&Object.hasOwn(studyBriefs,study)){
+  const [topic,needs,category]=studyBriefs[study]
+  service.value=category
+  $('textarea').value=(en?'Project type — ':'企劃類型　')+topic+'\n'+(en?'Reference — ':'參考案例　')+location.origin+location.pathname+'#study-'+study+'\n'+(en?'Details to discuss — ':'待討論　')+needs+'\n'
+ }
  function offerFields(){
   const data=list[service.selectedIndex]
   $('fieldset').hidden=!data
@@ -51,7 +61,7 @@ if($('.hero')){
   }
  }
  service.onchange=offerFields;offerFields()
- const brief=()=>[...form.querySelectorAll('select,fieldset,input:not([type=checkbox]),textarea')].filter(e=>!e.hidden).map(el=>{
+ const brief=()=>[...form.querySelectorAll('select,fieldset,input:not([type=checkbox]),textarea')].filter(e=>!e.hidden&&(!e.closest('#procurement')||e.value.trim())).map(el=>{
   const label=el.tagName==='FIELDSET'?el.querySelector('legend').textContent:el.parentNode.firstChild.textContent
   const value=el===service?service.selectedOptions[0].textContent:el.tagName==='FIELDSET'?all('#choices input:checked').map(t=>t.value).join(en?', ':'、'):el.value.trim()
   return label+' — '+(value||(en?'To discuss':'待討論'))
@@ -152,15 +162,114 @@ for (const image of all('.archiveGrid img[src^="https://i.ytimg.com/"]')) {
 }
 
 if($('#featureTabs')){
- const tabs=all('#featureTabs button')
+ const tabs=all('#featureTabs button'),compact=matchMedia('(max-width: 900px)')
+ let selectedTab=tabs[0]
  function chooseFeature(tab){
+  selectedTab=tab
   for(const button of tabs){
    const selected=button===tab
    button.setAttribute('aria-pressed',String(selected))
-   document.getElementById(button.getAttribute('aria-controls')).hidden=!selected
+   document.getElementById(button.getAttribute('aria-controls')).hidden=compact.matches&&!selected
   }
  }
  tabs.forEach(b=>b.onclick=()=>chooseFeature(b))
- chooseFeature(tabs[0])
- $('#featureTabs').hidden=false
+ function layoutFeatures(){chooseFeature(selectedTab);$('#featureTabs').hidden=!compact.matches}
+ compact.addEventListener('change',layoutFeatures);layoutFeatures()
+}
+
+if($('#studyTabs')){
+ const triggers=all('#studyTabs button')
+ function selectStudy(key){
+  const current=triggers.find(b=>b.dataset.study===key)||triggers[0]
+  for(const button of triggers){
+   button.setAttribute('aria-pressed',String(button===current))
+   document.getElementById(button.getAttribute('aria-controls')).hidden=button!==current
+  }
+ }
+ const readStudy=()=>selectStudy(location.hash.startsWith('#study-')?location.hash.slice(7):new URLSearchParams(location.search).get('study'))
+ triggers.forEach(button=>button.onclick=()=>{
+  selectStudy(button.dataset.study)
+  const url=new URL(location.href)
+  url.hash=button.getAttribute('aria-controls')
+  history.replaceState(null,'',url)
+ })
+ readStudy()
+ $('#studyTabs').hidden=false
+ addEventListener('hashchange',()=>{if(location.hash.startsWith('#study-'))readStudy()})
+}
+
+if($('#overview') && $('#quickOpen') && typeof $('#overview').showModal==='function'){
+ const viewer=$('#overview'),run=$('#reviewRun'),slides=all('.reviewSlide'),keys=all('.reviewNav div button')
+ let current=0,timer=null,finished=false
+ function paint(index){
+  current=index
+  slides.forEach((s,i)=>{s.hidden=i!==current;keys[i].setAttribute('aria-pressed',String(i===current))})
+ }
+ function pause(){
+  clearTimeout(timer);timer=null
+  run.textContent=finished?(en?'Replay':'重播'):(en?'Play':'播放')
+ }
+ function playGallery(){
+  pause()
+  if(finished){finished=false;paint(0)}
+  run.textContent=en?'Pause':'暫停'
+  timer=setTimeout(()=>{
+   if(current===slides.length-1){finished=true;pause();return}
+   paint(current+1);playGallery()
+  },5000)
+ }
+ function pickSlide(i){
+  finished=false;pause();paint((i+slides.length)%slides.length)
+ }
+ $('#quickOpen').onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return
+  e.preventDefault()
+  pickSlide(0);viewer.showModal()
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)playGallery()
+ }
+ keys.forEach((b,i)=>b.onclick=()=>pickSlide(i))
+ run.onclick=()=>timer===null?playGallery():pause()
+ viewer.addEventListener('keydown',e=>{
+  if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();pickSlide(current+(e.key==='ArrowRight'?1:-1));keys[current].focus()}
+  if(e.key==='Tab')pause()
+ })
+ viewer.addEventListener('close',pause)
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
+ $('#stopReview').onclick=()=>viewer.close()
+}
+
+// A fixed field of glints on long arcs. The film controls the drift.
+if($('#tide')&&!$('#desk')){
+ const canvas=$('#tide'),ctx=canvas.getContext('2d')
+ function drawTide(){
+  const {clientWidth:w,clientHeight:h}=canvas
+  if(!ctx||!w||!h)return
+  const d=Math.min(2,devicePixelRatio||1,2500/w)
+  canvas.width=w*d;canvas.height=h*d;ctx.scale(d,d)
+  let seed=100
+  const rand=()=>((seed=seed*16807%2147483647)/2147483647)
+  const narrow=innerWidth<=700
+  const fade=ctx.createLinearGradient(0,0,w,0)
+  fade.addColorStop(0,'#4577cb44');fade.addColorStop(.35,'#5488e40b');fade.addColorStop(.68,'#75b3ff66');fade.addColorStop(.92,'#badfffaa');fade.addColorStop(1,'#5488e455')
+  function y(x,t){
+   return h*((narrow?.49:.77)+.10*Math.sin(5*x-1.9)-.40*Math.pow(x,5)+t*(.08+.11*Math.cos(x*5+.5)))
+  }
+  ctx.strokeStyle=fade;ctx.fillStyle=fade
+  for(let i=0;i<45;i++){
+   const t=rand()*2-1
+   ctx.globalAlpha=.045+rand()*.19;ctx.lineWidth=.35+rand()*.4;ctx.beginPath()
+   for(let k=0;k<=200;k++)ctx.lineTo(w*k/200,y(k/200,t))
+   ctx.stroke()
+  }
+  for(let k=0;k<8500;k++){
+   const x=rand(),t=(rand()-.5)*2,r=Math.pow(rand(),5)
+   ctx.globalAlpha=.18+rand()*.78
+   ctx.beginPath();ctx.arc(w*x,y(x,t)+(rand()-.5)*h*.25*r,.28+rand()**6*1.02,0,Math.PI*2);ctx.fill()
+  }
+  for(let k=0;k<570;k++){
+   ctx.globalAlpha=rand()*.67
+   ctx.fillRect(rand()*w,rand()*h,1.1,1.1)
+  }
+ }
+ new ResizeObserver(drawTide).observe(canvas);drawTide()
 }

@@ -8,17 +8,17 @@
     "sha256": "82b85526424aeccad95a870dcfcadb1efc3f8bf233ca051491f183d30849c457"
   },
   "about/index.html": {
-    "sha256": "92d525fa116e8bb2c3156c97c28869ab859a48d986c3eb734cb9b99bc717222a"
+    "sha256": "1618e1f54548b5defc13a18e19757b095e328a2bb56d9ce16ff6e0f9af549b8e"
   },
   "display.ttf": {
     "etag": "\"4f161e0f019368284b3541c7aba34952\"",
     "sha256": "8cc3643535edf039aa5d95440a8542735e9197e4f4b8d9303e980fefbf5ab616"
   },
   "en/about/index.html": {
-    "sha256": "b293c17fa6db9e82ccf86720b9ce3cd62f2b936f826a868be63319199e516592"
+    "sha256": "42ee08e721132ca9814aaa9c3c3f2e8c51f2f453349fa4afbd61ba62954fa9ad"
   },
   "en/index.html": {
-    "sha256": "ecc85960dac4e22065976a4ca0186122fbf5b70203a44844fb37ed8ff85cbc44"
+    "sha256": "ba29f41e58e446e8ff33b60009b1b734c3925e421f54b3de7e2272d48f14f851"
   },
   "en/services/brand/index.html": {
     "sha256": "9c135b2a4b78fd9ee35ab86bba07e2844a76146f957e19cb53960242884ae19c"
@@ -81,7 +81,7 @@
     "sha256": "8121b251913ee667d0f90f06c135ba5ec0bb8faa7d9de350a562f8574021aec3"
   },
   "en/works/index.html": {
-    "sha256": "cd6a6064423237bcdc534d436cc130ca46616a2bb685fa04414e9f6c5828ea78"
+    "sha256": "8a1f8835208aee250613f17b711d135bfd53cb3c78796b4d91be4d21483f3d88"
   },
   "fei-bike.png": {
     "etag": "\"b39351cba855cd9b9abb7707ed45ddc2\"",
@@ -100,7 +100,7 @@
     "sha256": "38f883475b8835965276c42f922043e7c7902936fc2661c354540d1ce8d2ebc0"
   },
   "index.html": {
-    "sha256": "ae1e886c6de9971513ca616b59cccd9f6413cea2d6ba6c933c2d68a68544ce74"
+    "sha256": "1831b88a761c6d1a2f843a1ab0529dacbe395d2e6fc7bd71c064238b4e69aff7"
   },
   "island.png": {
     "etag": "\"574b1a3bed7d213a60151c4bc55c105f\"",
@@ -185,7 +185,7 @@
     "sha256": "009736d1aa39f4aeb670926e9f5b8767c3ec5bd940ec69bce188e36c081bfa07"
   },
   "site.js": {
-    "sha256": "3c017df4af1b395c405d3bfc6ea91a4a4477475b457b0e07cb2d887ddfb347b3"
+    "sha256": "60f4d68c707f447cc7bb70464964598e0574f314a45b98bd2d89b8a1c6ad9a0b"
   },
   "sitemap.xml": {
     "sha256": "40978dcd917189541130d4f1648b419c2697195cb2dc7a57884e9442f0c453ce"
@@ -246,6 +246,10 @@
     "etag": "\"1c5e3af0a5707126427393fcf04a29ad\"",
     "sha256": "4e2d451a3587b661766b3027622e3b20749b0eceef0ab1e5a2913af7577da629"
   },
+  "stills/moon2.webp": {
+    "etag": "\"ddccf328316d52c30249e6893a4f5357\"",
+    "sha256": "ce5b42fdccb4ee5ff678b4fe96576a799e60af375b5fadef9f1290c472b5f96d"
+  },
   "stills/moon3.webp": {
     "etag": "\"c57c30b1ac655ba26ab6282d34f3274b\"",
     "sha256": "fb0b83c65ff89f996aa57471e407020001c14c04049b75379d05df9c0026892a"
@@ -287,7 +291,7 @@
     "sha256": "03fa7bb2e8eaea10b369e0339b08280623994c6f5e51f40563ebeef7dfd79a87"
   },
   "style.css": {
-    "sha256": "2ccb7fed3f4d88a1cfc17d679fe7a9a08f07eae737783849d81ab4fbb4f2e1cf"
+    "sha256": "1771f416b6f1e1014597202eade7f4422981a5232a7c31777b5ef053e1b4b02d"
   },
   "work/arena/index.html": {
     "sha256": "351db1393de8151e47b9e36335d950c0fdb27966f301836fce3e1c33634ecf50"
@@ -335,6 +339,6 @@
     "sha256": "983469bb85fc1c727f79ce69074881a78d3c4a7d5b4d4056bd564db77d20ce6a"
   },
   "works/index.html": {
-    "sha256": "971577d5b1759f68ae6cc9e4795ec72e5761ac434bdd0c38634f0faccf122544"
+    "sha256": "bc171b43845791424f0e70f60f552b7c96c407dfa5f1f5120f55f6520a5ee640"
   }
 }
