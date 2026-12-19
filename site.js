@@ -37,6 +37,9 @@ if($('.hero')){
   service.value='social'
   $('textarea').value=(en?'Reference: ':'參考作品　')+location.origin+(en?'/en':'')+'/work/'+ref+'/\n'
  }else if([...service.options].some(o=>o.value===pick))service.value=pick
+ const interests={ads:['品牌廣告','Brand campaign'],live:['實拍與紀實','Live action'],ai:['AI 寫實影像與特效','AI cinema and VFX'],mv:['MV 動態與後製','Music video post'],originals:['原創節目與 IP','Originals and IP'],systems:['AI 系統與互動科技','Interactive technology']}
+ const interest=slug.get('interest')
+ if(!ref&&Object.hasOwn(interests,interest))$('textarea').value=(en?'Project type — ':'合作方向　')+interests[interest][Number(en)]+'\n'
  function offerFields(){
   const data=list[service.selectedIndex]
   $('fieldset').hidden=!data
@@ -69,21 +72,95 @@ if($('.hero')){
 }
 if($('#findWork')){
  const input=$('#findWork'),clear=$('#clearWork'),list=all('.archiveGrid article'),kinds=all('#kinds button')
- let group=0
+ const sections=all('.workGroup'),platforms=all('#platforms button')
+ const url=new URL(location.href)
+ const subtype=$('#subtype'),subgroups=[...subtype.options].map(o=>o.value).filter(Boolean)
+ const initial=url.searchParams.get('category')
+ let group=kinds.some(b=>b.dataset.category===initial)||subgroups.includes(initial)?initial:'',source=''
+ platforms.forEach(b=>b.onclick=()=>{source=b.dataset.source;filterWork()})
  function filterWork(){
   const keywords=input.value.toLowerCase().trim().split(/\s+/)
   let count=0
   for(const item of list){
-   const data=(item.textContent+' '+item.dataset.keys).toLowerCase()
-   item.hidden=Boolean(group&&Number(item.dataset.group)!==group)||!keywords.every(k=>data.includes(k))
+   const {primary,tags,keys,platform}=item.dataset
+   const matches=group==='films'?primary!=='systems':!group||group===primary||tags.split(' ').includes(group)
+   const data=(item.textContent+' '+keys).toLowerCase()
+   item.hidden=!matches||Boolean(source&&source!==platform)||!keywords.every(k=>data.includes(k))
    if(!item.hidden)count++
   }
-  kinds.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===group)))
-  clear.hidden=!group&&!input.value
-  $('#found').textContent=count?(en?count+' of '+list.length+' projects':'顯示 '+count+' 件，共 '+list.length+' 件作品'):(en?'No results. Try a different name or category.':'沒有符合的作品，請更換關鍵字或類別。')
+  for(const section of sections){
+   const n=section.querySelectorAll('article:not([hidden])').length
+   section.hidden=!n
+   section.querySelector('h2 span').textContent=String(n).padStart(2,'0')
+  }
+  subtype.value=subgroups.includes(group)?group:''
+  kinds.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===group)))
+  platforms.forEach(b=>b.setAttribute('aria-pressed',String(source===b.dataset.source)))
+  clear.hidden=!source&&!group&&!input.value
+  $('#found').textContent=count?(en?count+' projects':'顯示 '+count+' 件作品'):(en?'No results. Try a different name or category.':'沒有符合的作品，請更換關鍵字或類別。')
  }
+ function selectCategory(value){
+  group=value
+  if(group)url.searchParams.set('category',group)
+  else url.searchParams.delete('category')
+  history.replaceState(null,'',url)
+  filterWork()
+ }
+ subtype.onchange=()=>{source="";selectCategory(subtype.value)}
  input.oninput=filterWork
- kinds.forEach((b,i)=>b.onclick=()=>{group=i;filterWork()})
- clear.onclick=()=>{group=0;input.value='';filterWork();input.focus()}
+ kinds.forEach(b=>b.onclick=()=>{source='';selectCategory(b.dataset.category)})
+ clear.onclick=()=>{source='';input.value='';selectCategory('');input.focus()}
  filterWork()
+}
+
+if ($('#motion') && !$('#desk')) {
+ const film=$('#motion'),toggle=$('#motionToggle')
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+ let enabled=!reduced.matches && !navigator.connection?.saveData,visible=true
+ function label(){
+  const playing=!film.paused
+  toggle.classList.toggle('running',playing)
+  toggle.setAttribute('aria-label',playing?(en?'Pause background':'暫停背景動畫'):(en?'Play background':'播放背景動畫'))
+ }
+ function sync(){
+  if(!visible || !enabled || document.hidden){film.pause();return}
+  if(!film.src)film.src='/looks/ink12c.mp4'
+  film.muted=true
+  film.play().catch(error=>{if(error.name==='NotAllowedError')enabled=false;label()})
+ }
+ film.onplaying=()=>{film.classList.add('ready');label()}
+ film.onpause=label
+ film.onerror=()=>{toggle.hidden=true;film.classList.remove('ready')}
+ toggle.onclick=()=>{enabled=film.paused;sync()}
+ reduced.addEventListener('change',()=>{enabled=!reduced.matches;sync()})
+ document.addEventListener('visibilitychange',sync)
+ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(film)
+ label()
+ toggle.hidden=false
+ sync()
+}
+for (const image of all('.archiveGrid img[src^="https://i.ytimg.com/"]')) {
+ function fallback(){
+  const card=document.createElement('span'),mark=document.createElement('b')
+  card.className='edition e2'
+  mark.textContent='Yes100'
+  card.append(mark)
+  image.replaceWith(card)
+ }
+ image.addEventListener('error',fallback,{once:true})
+ if(image.complete&&!image.naturalWidth)fallback()
+}
+
+if($('#featureTabs')){
+ const tabs=all('#featureTabs button')
+ function chooseFeature(tab){
+  for(const button of tabs){
+   const selected=button===tab
+   button.setAttribute('aria-pressed',String(selected))
+   document.getElementById(button.getAttribute('aria-controls')).hidden=!selected
+  }
+ }
+ tabs.forEach(b=>b.onclick=()=>chooseFeature(b))
+ chooseFeature(tabs[0])
+ $('#featureTabs').hidden=false
 }
