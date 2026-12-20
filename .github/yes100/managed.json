@@ -1,24 +1,24 @@
 {
   "Yes100-EN.pdf": {
-    "etag": "\"7b7dd5fdc0dc8d75a0b5e132fd30fc52\"",
-    "sha256": "8dfd5f514bc9795242814033119612e415ce4dd2dfb8cc5279458e0017da5492"
+    "etag": "\"610a82c58cbef899b70511710aa18bf8\"",
+    "sha256": "d8d8109a28c6d644f3f74a89861a66d59ca394a8639839d3c0e2013cbe4ff208"
   },
   "Yes100-TW.pdf": {
-    "etag": "\"103ef2bc07ab0a1974277ebe7cca7bcb\"",
-    "sha256": "82b85526424aeccad95a870dcfcadb1efc3f8bf233ca051491f183d30849c457"
+    "etag": "\"d4376c09882ffdd9224b26116da1335b\"",
+    "sha256": "fc48f43b6dfb8d8fdea29dcf00736cf0ea34be841f15e8a9c6b1815395c949c7"
   },
   "about/index.html": {
-    "sha256": "1618e1f54548b5defc13a18e19757b095e328a2bb56d9ce16ff6e0f9af549b8e"
+    "sha256": "5b56a0a7fac5b94785f3a5e54b613ee83c9caacdf54773310af53e233b30f083"
   },
   "display.ttf": {
     "etag": "\"4f161e0f019368284b3541c7aba34952\"",
     "sha256": "8cc3643535edf039aa5d95440a8542735e9197e4f4b8d9303e980fefbf5ab616"
   },
   "en/about/index.html": {
-    "sha256": "42ee08e721132ca9814aaa9c3c3f2e8c51f2f453349fa4afbd61ba62954fa9ad"
+    "sha256": "ab9dba2749eff1f6d248ebf7da89363e3f2dc262b4dbf29e4c6d06af80c64b48"
   },
   "en/index.html": {
-    "sha256": "ba29f41e58e446e8ff33b60009b1b734c3925e421f54b3de7e2272d48f14f851"
+    "sha256": "c3522654a4d7d05027529e4fb350564b637ffef40eb0106baf905c0241b5d375"
   },
   "en/services/brand/index.html": {
     "sha256": "9c135b2a4b78fd9ee35ab86bba07e2844a76146f957e19cb53960242884ae19c"
@@ -39,13 +39,13 @@
     "sha256": "b30b528a43a83c5ddf4096479a4805d3a0688145eb144632512d0f8a158390db"
   },
   "en/work/caotun-boyz/index.html": {
-    "sha256": "42b0547ae255e4cb8d99ba4e37f38f652fa7b3084920fe1f05b185a12ab3e952"
+    "sha256": "948cef579e6f88f89a1b973d0882d03543ec5d173a97953e1dca391f5ab70b87"
   },
   "en/work/chicken-battle/index.html": {
     "sha256": "310344f34372b575e25f330e7e77e64d51b4245dada0cf88cbe7659b05f05ad6"
   },
   "en/work/dacome/index.html": {
-    "sha256": "3f123a59e9484f850901c0b03cf1028c5b1144b60142939673152479f00ef94d"
+    "sha256": "7cff2ab62b51df0480c7cbe864f40013521b3e23ab651503666d5bc9f2bd4ff1"
   },
   "en/work/fei-bike/index.html": {
     "sha256": "7ec979e6e761b0bb8e03fabbea055f1249a71031ca9c26695b60ebf143e8506f"
@@ -54,7 +54,7 @@
     "sha256": "d52801393fc8db3893d46ee17e1dd0f0fb908d21e32fdf4d9daa9e73e5b17e59"
   },
   "en/work/hip-hop-never-dies/index.html": {
-    "sha256": "843930b18900e545d9d98beaca259788d8bbb6857391d31e055c367a5d03481b"
+    "sha256": "29aff3614400d15f3770ffd12597d7c61d080f2091b4c6392ab9a7f3bd63d2d5"
   },
   "en/work/hotai/index.html": {
     "sha256": "592d0d4097ec2d73e195b61321aea4d74f4049851f86ea26dc12e1e6ff37fb9e"
@@ -81,7 +81,7 @@
     "sha256": "8121b251913ee667d0f90f06c135ba5ec0bb8faa7d9de350a562f8574021aec3"
   },
   "en/works/index.html": {
-    "sha256": "8a1f8835208aee250613f17b711d135bfd53cb3c78796b4d91be4d21483f3d88"
+    "sha256": "2bc4ec9f46d90cbf4f73489933261edc24c646002fc67f69cc294e11d8f9a95d"
   },
   "fei-bike.png": {
     "etag": "\"b39351cba855cd9b9abb7707ed45ddc2\"",
@@ -100,7 +100,7 @@
     "sha256": "38f883475b8835965276c42f922043e7c7902936fc2661c354540d1ce8d2ebc0"
   },
   "index.html": {
-    "sha256": "1831b88a761c6d1a2f843a1ab0529dacbe395d2e6fc7bd71c064238b4e69aff7"
+    "sha256": "0d0cb8481fef3be9bb8420dd6762e352c447b7928aff837bccbf7d5ed243721d"
   },
   "island.png": {
     "etag": "\"574b1a3bed7d213a60151c4bc55c105f\"",
@@ -297,13 +297,13 @@
     "sha256": "351db1393de8151e47b9e36335d950c0fdb27966f301836fce3e1c33634ecf50"
   },
   "work/caotun-boyz/index.html": {
-    "sha256": "974ab094d34b8f5e4c3b6489e740475747b3c03b08b4bc0054362a51ad0edce1"
+    "sha256": "3358a4222f5657e458a579730238d0bf9e3792dba08bf8087ba07dc21a3b2972"
   },
   "work/chicken-battle/index.html": {
     "sha256": "770d497689400e115c129608c691093b5807a6e6d50760822c95d08c20080497"
   },
   "work/dacome/index.html": {
-    "sha256": "ae432574c0042647c3221c278816c659733ac9f0b2f2d66cd8abd5e9c9aab2b9"
+    "sha256": "e19c0784d24393bbdb766feccb9a7821f05df2edc77f70eba807428d99aecb32"
   },
   "work/fei-bike/index.html": {
     "sha256": "12e140a5d6fe41d82226e0c7a65a394c12705ad27b51937d918b5db80bcf4c2b"
@@ -312,7 +312,7 @@
     "sha256": "5464fb7e149e3d248cd0ccdf6f6d5caea6e393835b400b60549a8fcd97dce83e"
   },
   "work/hip-hop-never-dies/index.html": {
-    "sha256": "b5dd5748b44862d0f85c03157347cb41232132d9f1cd0c5fbfffe516ac4c8d00"
+    "sha256": "fa90334961af5a6b7e07b02805ae06949a6e7020c5a472d384a3cd5c53970534"
   },
   "work/hotai/index.html": {
     "sha256": "434882d1de31a9751803b4fff025d3e87949ad49b4c2ca41a13fdff7897c8911"
@@ -339,6 +339,6 @@
     "sha256": "983469bb85fc1c727f79ce69074881a78d3c4a7d5b4d4056bd564db77d20ce6a"
   },
   "works/index.html": {
-    "sha256": "bc171b43845791424f0e70f60f552b7c96c407dfa5f1f5120f55f6520a5ee640"
+    "sha256": "e3256164f1ae02c30e41eae4d6716aeefc2286fda9ee321b6f66945899456caf"
   }
 }
