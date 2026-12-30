@@ -12,20 +12,23 @@ all('[data-video]').forEach(a=>a.onclick=e=>{
  $('#player').replaceChildren(f);$('dialog a').href=a.href;dialog.showModal()
 })
 $('dialog button').onclick=()=>dialog.close();dialog.onclose=()=>$('#player').replaceChildren()
-if($('.hero')){
- function select(group,n){group.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===n)))}
- const genres=all('#genres button')
- genres.forEach((b,i)=>b.onclick=()=>{select(genres,i);all('.episode').forEach(card=>card.hidden=i!==0&&!card.dataset.cats.split(' ').includes(b.dataset.genre))})
- const filters=all('#filters button')
- filters.forEach((b,i)=>b.onclick=()=>{select(filters,i);all('.workEntry').forEach(a=>a.hidden=!!i&&Number(a.dataset.kind)!==i)})
+if($('#lab')){
  const ratios=all('#ratios button'),slider=$('input[type=range]'),photo=$('#photo')
  let width=0
- function crop(i){select(ratios,i);width=[16/9,4/5,9/16][i]/2;$('#crop').style.width=width*100+'%';slider.oninput()}
+ function crop(i){ratios.forEach((r,j)=>r.setAttribute('aria-pressed',String(i===j)));width=[16/9,4/5,9/16][i]/2;$('#crop').style.width=width*100+'%';slider.oninput()}
  slider.oninput=()=>$('#crop').style.left=Number(slider.value)*(1-width)+'%'
  ratios.forEach((b,i)=>b.onclick=()=>crop(i));crop(0)
  function move(e){let r=photo.getBoundingClientRect();slider.value=100*((e.clientX-r.left)/r.width-width/2)/(1-width);slider.oninput()}
  photo.onpointerdown=e=>{photo.setPointerCapture(e.pointerId);move(e)}
  photo.onpointermove=e=>{if(photo.hasPointerCapture(e.pointerId))move(e)}
+}
+if($('.hero')){
+ if(location.hash==='#lab')location.replace((en?'/en/':'/')+'services/social/#lab')
+ function select(group,n){group.forEach((b,i)=>b.setAttribute("aria-pressed",String(i===n)))}
+ const genres=all('#genres button')
+ genres.forEach((b,i)=>b.onclick=()=>{select(genres,i);all('.episode').forEach(card=>card.hidden=i!==0&&!card.dataset.cats.split(' ').includes(b.dataset.genre))})
+ const filters=all('#filters button')
+ filters.forEach((b,i)=>b.onclick=()=>{select(filters,i);all('.workEntry').forEach(a=>a.hidden=!!i&&Number(a.dataset.kind)!==i)})
  const form=$('form'),service=$('select'),statusBox=$('[role=status]')
  const slug=new URLSearchParams(location.search), choices=$('#choices')
  const list=JSON.parse(form.dataset.options),pick=slug.get('service'),ref=slug.get('ref')
@@ -61,7 +64,7 @@ if($('.hero')){
   }
  }
  service.onchange=offerFields;offerFields()
- const brief=()=>[...form.querySelectorAll('select,fieldset,input:not([type=checkbox]),textarea')].filter(e=>!e.hidden&&(!e.closest('#procurement')||e.value.trim())).map(el=>{
+ const brief=()=>[...form.querySelectorAll('select,fieldset,input:not([type=checkbox]),textarea')].filter(e=>!e.hidden&&!e.closest('[hidden]')&&(!e.closest('#procurement')||e.value.trim())).map(el=>{
   const label=el.tagName==='FIELDSET'?el.querySelector('legend').textContent:el.parentNode.firstChild.textContent
   const value=el===service?service.selectedOptions[0].textContent:el.tagName==='FIELDSET'?all('#choices input:checked').map(t=>t.value).join(en?', ':'、'):el.value.trim()
   return label+' — '+(value||(en?'To discuss':'待討論'))
@@ -134,7 +137,7 @@ if ($('#motion') && !$('#desk')) {
  }
  function sync(){
   if(!visible || !enabled || document.hidden){film.pause();return}
-  if(!film.src)film.src='/looks/ink12c.mp4'
+  if(!film.src)film.src=matchMedia('(max-width: 700px)').matches?'/looks/ink-mobile.mp4':'/looks/ink12c.mp4'
   film.muted=true
   film.play().catch(error=>{if(error.name==='NotAllowedError')enabled=false;label()})
  }
@@ -272,4 +275,21 @@ if($('#tide')&&!$('#desk')){
   }
  }
  new ResizeObserver(drawTide).observe(canvas);drawTide()
+}
+
+if(document.querySelector('.routes')){
+ const params=new URLSearchParams(location.search),sel=$('#contact select'),note=$('#contact textarea')
+ const workshop=en?'Team / audience — \nNumber of attendees — \nPreferred date and duration — \nLocation or online — \nLearning goals — \nContact — ':'團隊與學員背景　\n人數　\n日期與時數　\n地點或線上　\n希望學會的內容　\n聯絡窗口　'
+ const tender=en?'Project / agency — \nBid deadline — \nScope and roles — \nDeliverables — \nContact — ':'案名與機關　\n投標截止日　\n希望協作的項目　\n交付規格　\n聯絡窗口　'
+ if(params.get('plan')==='tender' && !note.value){sel.selectedOptions[0].textContent=en?'Tender production':'標案影像協作';$('#procurement').open=true;note.value=tender}
+ function trainingFields(){
+  const active=sel.value==='training'
+  if(active&&!note.value)note.value=workshop
+  if(!active&&note.value===workshop)note.value=''
+  if(sel.value!=='public'&&note.value===tender)note.value=''
+  $('#procurement').hidden=active
+ }
+ sel.addEventListener('change',trainingFields);trainingFields()
+ const clips=all('#concepts video')
+ clips.forEach(v=>v.addEventListener('play',()=>clips.forEach(other=>{if(other!==v)other.pause()})))
 }

@@ -1,87 +1,106 @@
 {
   "Yes100-EN.pdf": {
-    "etag": "\"610a82c58cbef899b70511710aa18bf8\"",
-    "sha256": "d8d8109a28c6d644f3f74a89861a66d59ca394a8639839d3c0e2013cbe4ff208"
+    "etag": "\"6c217ae056f89941d01b6dd43c48ae77\"",
+    "sha256": "b922adda6a3ce4dbfbcc45519dce02ed1e2412f598463efdacbcc997f1ee4c00"
   },
   "Yes100-TW.pdf": {
-    "etag": "\"d4376c09882ffdd9224b26116da1335b\"",
-    "sha256": "fc48f43b6dfb8d8fdea29dcf00736cf0ea34be841f15e8a9c6b1815395c949c7"
+    "etag": "\"c14943b3d3700d610831153a71289489\"",
+    "sha256": "aa5592b1a6e7be2d85f5f8cebfc1a01aef828f9c5cd1c2572cb55849d33621d1"
   },
   "about/index.html": {
-    "sha256": "5b56a0a7fac5b94785f3a5e54b613ee83c9caacdf54773310af53e233b30f083"
+    "sha256": "5586a29a17c5335f7f09840fb64583f0b2c79796c7ac212a1f91f221075693bb"
   },
-  "display.ttf": {
-    "etag": "\"4f161e0f019368284b3541c7aba34952\"",
-    "sha256": "8cc3643535edf039aa5d95440a8542735e9197e4f4b8d9303e980fefbf5ab616"
+  "concepts/coffee.mp4": {
+    "etag": "\"5eab72041d8ceb6080cb6d65b02a242e\"",
+    "sha256": "fa917f5bb663970374b9244bc22ef6e28c92336ba5a1db50e3bd296f8e11d52e"
+  },
+  "concepts/coffee.webp": {
+    "etag": "\"d535011e9eec0399ad3d6b1ca142260f\"",
+    "sha256": "63577cab3f7f5644e81f75ba30271a0fba9c1cac1c90f2288b7dcfa71c823099"
+  },
+  "concepts/winter.mp4": {
+    "etag": "\"ba8876a3c8ba73bea67f710b1d158409\"",
+    "sha256": "3863d8c2d4110e7cee2bec2088104b1ce28dd24dbce4fc37891d10bb07c18201"
+  },
+  "concepts/winter.webp": {
+    "etag": "\"d422224bcffce4e5afddea81f4fde73e\"",
+    "sha256": "0e353f74c9234e449172aa87703d4aed9838564e04d4814a6ee8c5b01bcbdc64"
+  },
+  "display.woff2": {
+    "etag": "\"14b66187d6e2faa3d4514cd30a176a0a\"",
+    "sha256": "643d5cd479746f91c99f7bf3b5ea0f9d893ee92688f415d772e0e59ad5c810cb"
   },
   "en/about/index.html": {
-    "sha256": "ab9dba2749eff1f6d248ebf7da89363e3f2dc262b4dbf29e4c6d06af80c64b48"
+    "sha256": "75d04853254ad7bdee10f5fb6a290d56bbbc82b5965e4f81ebbd77ccd40e572e"
   },
   "en/index.html": {
-    "sha256": "c3522654a4d7d05027529e4fb350564b637ffef40eb0106baf905c0241b5d375"
+    "sha256": "ef1f59c0a194da56fb29dffd1143c892e1d955f8fe953da81e8ced55d276808a"
   },
   "en/services/brand/index.html": {
-    "sha256": "9c135b2a4b78fd9ee35ab86bba07e2844a76146f957e19cb53960242884ae19c"
+    "sha256": "c3f0b50f15555414eeb69309c9576da7d42772695fa450321a3e2eeab2070ca3"
   },
   "en/services/music/index.html": {
-    "sha256": "198debdfebebe970c9c3b87be48b317448202be1d4470aee468becf1217a6c61"
+    "sha256": "b473042344bff8b97b089625ab3285c39c7f32947471efb79e55e2fc09ecff1a"
   },
   "en/services/public/index.html": {
-    "sha256": "7edc805274d24ef1ff3c20b09d2a2cd33ce7b9b0b7872cb1f63d85750da37372"
+    "sha256": "b32e29753cf20ffc98023459b18d4a18dc26f1d6173dae9a98c54c05921e22b9"
   },
   "en/services/social/index.html": {
-    "sha256": "fc7936414b5b60573c6daead9019a5dcf0877a0cbf9cfacc68424983385052af"
+    "sha256": "611c3962da2215c2bef6badac0f065f7f8a46889f2325458565f35c80038a147"
   },
   "en/services/technology/index.html": {
-    "sha256": "eadba1df4caf2c987fc9d37e8cee5b93ca886efc39b6938c719db842193fc9ec"
+    "sha256": "3629d301b25817e0aae51331a0993bc4aff3fb3f9c6d43702521a88dc0e71155"
+  },
+  "en/work/ai-shorts/index.html": {
+    "sha256": "ae1c30ba6aa4ccc31d52d36726c4dedc3182b800c7c658497a0c3ac4daa1743a"
   },
   "en/work/arena/index.html": {
-    "sha256": "b30b528a43a83c5ddf4096479a4805d3a0688145eb144632512d0f8a158390db"
+    "sha256": "43f39c31aa682fc60fd3820a7b9136a2aebf4a1e153246024fb372c5b56eb5dd"
   },
   "en/work/caotun-boyz/index.html": {
-    "sha256": "948cef579e6f88f89a1b973d0882d03543ec5d173a97953e1dca391f5ab70b87"
+    "sha256": "615b61e564f6ac9e865848ce77d3f24ef67fb26aa60613ed31404e0aeb530b33"
   },
   "en/work/chicken-battle/index.html": {
-    "sha256": "310344f34372b575e25f330e7e77e64d51b4245dada0cf88cbe7659b05f05ad6"
+    "sha256": "d6c93a6f780e0f9780f3cddd585174cd4e4c5d269b77fa41f8592f1034a4bcfe"
   },
   "en/work/dacome/index.html": {
-    "sha256": "7cff2ab62b51df0480c7cbe864f40013521b3e23ab651503666d5bc9f2bd4ff1"
+    "sha256": "f7d513291f39fd971df91c79b0c19110006fdea21bee2f9c703c0b30aa010e28"
   },
   "en/work/fei-bike/index.html": {
-    "sha256": "7ec979e6e761b0bb8e03fabbea055f1249a71031ca9c26695b60ebf143e8506f"
+    "sha256": "d12534edd8bbdcfbfe5f3f440b6faba096cb26670da18e9d236f67b33291b5f3"
   },
   "en/work/guandu/index.html": {
-    "sha256": "d52801393fc8db3893d46ee17e1dd0f0fb908d21e32fdf4d9daa9e73e5b17e59"
+    "sha256": "97b3c401e6c15ca0bbcb6c1d226ce053014b293a008e3f422e46759d4ef81c08"
   },
   "en/work/hip-hop-never-dies/index.html": {
-    "sha256": "29aff3614400d15f3770ffd12597d7c61d080f2091b4c6392ab9a7f3bd63d2d5"
+    "sha256": "39e1d61259996a95bb498f65609430228885873536c369b67f8ea8f3e85751c5"
   },
   "en/work/hotai/index.html": {
-    "sha256": "592d0d4097ec2d73e195b61321aea4d74f4049851f86ea26dc12e1e6ff37fb9e"
+    "sha256": "d3288f92118bd960dbf89c55bb7f9dce93daa482e6412847081cf73d96483118"
   },
   "en/work/island/index.html": {
-    "sha256": "b1bee369c5dd0b61acab397b14ccbcd824adf62a98253a062c4467693d4c1edc"
+    "sha256": "3ee6add499193ee6708d7fe5578d9a606f8f3e9198886ffee76addeedf8293ff"
   },
   "en/work/moon-session/index.html": {
-    "sha256": "0dbaf37cf0df229a3fcf6f164d8fbbbd5dcaa64266a73222622992fac31eb288"
+    "sha256": "81b603ac69efce5b361de690f5fe49610ed3b969d9d7d54e937ae1a106cdd524"
   },
   "en/work/rap-battle/index.html": {
-    "sha256": "8cd1523fda5a6980596fe783cb4ba936d138e26bb826a00aa6a1ee38bd6e3f37"
+    "sha256": "2a7a2d2c8f82aba75481a2e136ceb7b1321b4dc1761a2afe289c5d12bef08a57"
   },
   "en/work/star-avenue/index.html": {
-    "sha256": "0f358b6d3c647e50a561adae42482c3787ee7c27ec882d366657620e0c39c587"
+    "sha256": "afa2c5f17c53c9112b3b0da483012c0e7081ffc7a69cfe82e30c91325375f571"
   },
   "en/work/strawberry-generation/index.html": {
-    "sha256": "399e6a60e3a44230e0a1638fe5cc1a096a00e6eb1c147e0a3b0e86bb4ef78516"
+    "sha256": "cb600e2d65e0a4d7d3f23fa2672a9ecf5d9b79383ef0ce3b0c215df7a17d961d"
   },
   "en/work/tainan-hq-tour/index.html": {
-    "sha256": "ab59429f4efdba6614d36d11011a52cd868db83d1c4a4e504d7a9e3551b4090c"
+    "sha256": "abe83829077e1f22aab9d9e2891ee975dc367cf71c4083915d03174d47b2a515"
   },
   "en/work/tainan/index.html": {
-    "sha256": "8121b251913ee667d0f90f06c135ba5ec0bb8faa7d9de350a562f8574021aec3"
+    "sha256": "f19e43237a7b0c100621f9fe41832a80c5bd0a2fd139543c6232b4560b6f091d"
   },
   "en/works/index.html": {
-    "sha256": "2bc4ec9f46d90cbf4f73489933261edc24c646002fc67f69cc294e11d8f9a95d"
+    "sha256": "d0021fe1dff94a794f56fbddc4de22efe2d14ede6034b19060211d4b99322d29"
   },
   "fei-bike.png": {
     "etag": "\"b39351cba855cd9b9abb7707ed45ddc2\"",
@@ -91,16 +110,20 @@
     "etag": "\"67010f8e95e112af535dbe3e41a23713\"",
     "sha256": "90525280ab0419fbab277d79531a6678f9601c38fdc4c9dee11d1ae43fce2456"
   },
-  "hotai/family.jpg": {
-    "etag": "\"55c72fc87891a8bd4a2487c62a0ad57d\"",
-    "sha256": "58cc1306dd7ca9f2ffce171b9f261b652bddd482d16ec6bd7161935fbea4f79e"
+  "hotai/coast.webp": {
+    "etag": "\"2667801f7515ad0f3ddcc73216338dab\"",
+    "sha256": "44165fb576fbb86da8868143c466c80c1346f70aaae8282ac5ac65c7563007ba"
   },
-  "hotai/pets.jpg": {
-    "etag": "\"4b3db9f6507079100d71c7b858cb4b72\"",
-    "sha256": "38f883475b8835965276c42f922043e7c7902936fc2661c354540d1ce8d2ebc0"
+  "hotai/family.webp": {
+    "etag": "\"5fc06e2447bbc42b658b3917d21a8450\"",
+    "sha256": "b1c74829d38d244a1dd8fc3bb3dcf8a98b887c347a9468e4a155181f243c9c1e"
+  },
+  "hotai/pets.webp": {
+    "etag": "\"9cb7b1840f0a4b09998615d05254d059\"",
+    "sha256": "8220feea31e97f23a292a43f5e98ea3ac9cbf5236be068c6b3174edb14990aaf"
   },
   "index.html": {
-    "sha256": "0d0cb8481fef3be9bb8420dd6762e352c447b7928aff837bccbf7d5ed243721d"
+    "sha256": "3a851c71ea1886046e994b25707922a6160ad6989a8ebb7091b8211c458a0e69"
   },
   "island.png": {
     "etag": "\"574b1a3bed7d213a60151c4bc55c105f\"",
@@ -109,6 +132,10 @@
   "logo.webp": {
     "etag": "\"3ed5826212a738c04a713847ae71b511\"",
     "sha256": "972096d0c88a2f9d223a6776d1d2f72f520e0370922d6096361e8ad12fae8b0b"
+  },
+  "looks/ink-mobile.mp4": {
+    "etag": "\"0b39a4cf45c72cc7a6663f3851e2f7c8\"",
+    "sha256": "792c93998f91d857050f22868630d95b52d8bbbc289df2a661b7aa89c3ac789a"
   },
   "looks/ink12c.mp4": {
     "etag": "\"5f25164b3e9f05791bb114229c67d709\"",
@@ -122,9 +149,9 @@
     "etag": "\"62db167d0c393bc3e07ad35beede38e7\"",
     "sha256": "e7d74f8c30a82feb05ba678c790d51d144422e90138658706ac4320c4ef20f17"
   },
-  "manrope.ttf": {
-    "etag": "\"cd1bd32b69639681654dcc14e3aa825d\"",
-    "sha256": "1aa6a8d840deeb213d11de2060e4b736b5c2037ec024a9b2708cf62a0e773661"
+  "manrope.woff2": {
+    "etag": "\"9ffa90a5f5b57a5758ef97db58cd8d92\"",
+    "sha256": "9e699b036a8aeeec192138016b252cfb30b09928f90ca48517b639ac1a818e4c"
   },
   "reels/DSuccZYEffB.jpg": {
     "etag": "\"a08542ed58933163a60b86fc31eab45c\"",
@@ -146,19 +173,19 @@
     "sha256": "d412a03b503bc84827f5491e075cd7061e8eb7bdb91a6738ef5bf4db354ef41a"
   },
   "services/brand/index.html": {
-    "sha256": "83b13d90a0117a6e12f3d38423f1c4c94d10834297fc941c85cb871d5e66aba6"
+    "sha256": "231d281d01809033f73c7fb90cbc13297e4c799245eda778064d448d433720d4"
   },
   "services/music/index.html": {
-    "sha256": "9996f1ec4053f4644c59b82f8e279f63c289857a2515d4d51aaa62dccbc39bcb"
+    "sha256": "b62c3b7a5e826e948eac4518a248ae18e4ffa3e2ade52ae9173c03ff4688088f"
   },
   "services/public/index.html": {
-    "sha256": "5df03fb47c767b0d7d78b28a6335476d22b1cd1fd2b8a12657fbcd4473044687"
+    "sha256": "b0dcd0639bca8cf40666dad54145aa250181f49d81c3c7243e8421e26124eec4"
   },
   "services/social/index.html": {
-    "sha256": "7d30ef26ec9620db1d151dd3db601cbcb059d1c7eecfb87b87f40ddf5bcd6c9b"
+    "sha256": "ac49c61896f2f5152301e3a1cbd2e067abf3e0f09590b363c2790e4a85e0c08f"
   },
   "services/technology/index.html": {
-    "sha256": "db74b7e4051bb84e4687a72e13ed40bcffe27c9c053b947944a89f050ca3feaa"
+    "sha256": "d7f6da6bbb259399dcb8252c30b0dead0a8df265338e9184da11e3e2688dc4d9"
   },
   "shows/1-NYYPKji-c.jpg": {
     "etag": "\"59caec3d42b53aaa58f0c71062509dc8\"",
@@ -185,14 +212,14 @@
     "sha256": "009736d1aa39f4aeb670926e9f5b8767c3ec5bd940ec69bce188e36c081bfa07"
   },
   "site.js": {
-    "sha256": "60f4d68c707f447cc7bb70464964598e0574f314a45b98bd2d89b8a1c6ad9a0b"
+    "sha256": "067fa078e46d2de18085cac72fc975b19341855b8488ed3c73a6a7ec081e6705"
   },
   "sitemap.xml": {
-    "sha256": "40978dcd917189541130d4f1648b419c2697195cb2dc7a57884e9442f0c453ce"
+    "sha256": "fccf2fc8686e217f919a63af97a0382a9b246cf5be9f70212e01096f290f328b"
   },
-  "song.ttf": {
-    "etag": "\"ef4e84de4d1029c8b6cdaedefa2133aa\"",
-    "sha256": "ac43fc13fa01b36af4fe0f5f0d08db8e78f557f5afebe3634ba59e9f7206c74a"
+  "song.woff2": {
+    "etag": "\"003a2abfdfacd8722c41ca6fc3ba9293\"",
+    "sha256": "380bec3c14623f398a2e70f5e4036cedfdcca7f472a44b531c8c1713de3751d9"
   },
   "stills/dk1.webp": {
     "etag": "\"dc02414e76df98630f9c7b4c6dd659ad\"",
@@ -291,54 +318,57 @@
     "sha256": "03fa7bb2e8eaea10b369e0339b08280623994c6f5e51f40563ebeef7dfd79a87"
   },
   "style.css": {
-    "sha256": "1771f416b6f1e1014597202eade7f4422981a5232a7c31777b5ef053e1b4b02d"
+    "sha256": "cf2667172fef9e38f830f6cd9486b2c6542152c2f0fd76addee721ce052dc8c8"
+  },
+  "work/ai-shorts/index.html": {
+    "sha256": "2facb8f84dc7c0842cdf658696fb0b8cd43fa2cfb9863339a0db6c5f2964a80a"
   },
   "work/arena/index.html": {
-    "sha256": "351db1393de8151e47b9e36335d950c0fdb27966f301836fce3e1c33634ecf50"
+    "sha256": "f83f6abd3c402e378485ab23b3b7907217ad7a0d6fc6a5e13ad114728e46eaef"
   },
   "work/caotun-boyz/index.html": {
-    "sha256": "3358a4222f5657e458a579730238d0bf9e3792dba08bf8087ba07dc21a3b2972"
+    "sha256": "e4d07fac8ff481d30889905ee2d697f6c843d52d33b901dfce49f271c0a74f5b"
   },
   "work/chicken-battle/index.html": {
-    "sha256": "770d497689400e115c129608c691093b5807a6e6d50760822c95d08c20080497"
+    "sha256": "0b1694e24d891d0ff3b5b9e96ad6220bb3b509a5345acb1e5d5b3b02c284abe7"
   },
   "work/dacome/index.html": {
-    "sha256": "e19c0784d24393bbdb766feccb9a7821f05df2edc77f70eba807428d99aecb32"
+    "sha256": "75200720790e702e670554713d1cf311b984e9fc89883c142edadbd7a23f53d2"
   },
   "work/fei-bike/index.html": {
-    "sha256": "12e140a5d6fe41d82226e0c7a65a394c12705ad27b51937d918b5db80bcf4c2b"
+    "sha256": "ca60a260c303faa5957b7ab6f7c650ca80c2b05efa28d868cb971a8552990884"
   },
   "work/guandu/index.html": {
-    "sha256": "5464fb7e149e3d248cd0ccdf6f6d5caea6e393835b400b60549a8fcd97dce83e"
+    "sha256": "b1e5912f2e33dab6f1778d35545236e4512589ab44ed6bf6f558ebf8bcdbe45d"
   },
   "work/hip-hop-never-dies/index.html": {
-    "sha256": "fa90334961af5a6b7e07b02805ae06949a6e7020c5a472d384a3cd5c53970534"
+    "sha256": "7d43831d54b6529da406a5e81eb93c8dd36bbeed83e1f60beac1fc08d5e2cbf1"
   },
   "work/hotai/index.html": {
-    "sha256": "434882d1de31a9751803b4fff025d3e87949ad49b4c2ca41a13fdff7897c8911"
+    "sha256": "206687583ba7c7fdec371a9050b7024d5824bd291b10d330669b0e447280104c"
   },
   "work/island/index.html": {
-    "sha256": "41508022d17e3f70d18afa180c6347b27f67b65097c59fbbfb9415cb7f870d91"
+    "sha256": "8094ab61076b7e6e93cbe21c54a88169b30801a83d186eead19c7e594c2f3a96"
   },
   "work/moon-session/index.html": {
-    "sha256": "1aa1434c4a8f8fbbd03651afbdd5f272fa4ff1e0b9a1e682bdfca1c8eb6e1928"
+    "sha256": "12ff7f8cf50b2053ac4c8d4e6a377c8141ed689f14a81223991f4a0561cdbf5b"
   },
   "work/rap-battle/index.html": {
-    "sha256": "21be8aa68d9dc99f1d4a4ef85b8566d639964925f9dc84fb63c1bb37066e41e7"
+    "sha256": "9b0ffe0d1cfa089bb4a9ec7613c2d5029e9a92fe51b320d8ce0a2cfa98a3d34d"
   },
   "work/star-avenue/index.html": {
-    "sha256": "621bc0d7ae3c8e86f78c4d4c063ef2abc3b2f59114755b502609df1ea2f0cfde"
+    "sha256": "d48d2cf64c8cc6e4fd9e1ca8774fc208391b133f65bd355399befdf8d66c85b3"
   },
   "work/strawberry-generation/index.html": {
-    "sha256": "d3e5d355ab48c24fb1751b18c390635f1430be46705e9283e373e1b93377fa09"
+    "sha256": "a1d0e307e2da09366478815703b7305d19f0199ada63e44ad3d8395470d774c9"
   },
   "work/tainan-hq-tour/index.html": {
-    "sha256": "85c4e3dafe2b06b2c1a8f73787d6d0dbd523bacdcd946e5843f06858d2e61789"
+    "sha256": "f2116e17c26a18b5279a5b93c70a3383d05ffcac9d31848969c236fd41942b2c"
   },
   "work/tainan/index.html": {
-    "sha256": "983469bb85fc1c727f79ce69074881a78d3c4a7d5b4d4056bd564db77d20ce6a"
+    "sha256": "5fa41795779672b12eea73495947549fc672d44a5b12353cd14a8d70d3c8864a"
   },
   "works/index.html": {
-    "sha256": "e3256164f1ae02c30e41eae4d6716aeefc2286fda9ee321b6f66945899456caf"
+    "sha256": "15d50696689386c60e66b100a03fd07cf2596aa1f82df54bcbd06cb30da9911a"
   }
 }

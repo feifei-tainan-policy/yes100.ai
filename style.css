@@ -1,6 +1,6 @@
-@font-face{font-family:DM;src:url(/display.ttf);font-display:swap}
-@font-face{font-family:Man;src:url(/manrope.ttf);font-weight:200 800;font-display:swap}
-@font-face{font-family:Song;src:url(/song.ttf);font-weight:200 900;font-display:swap}
+@font-face{font-family:DM;src:url(/display.woff2);font-display:swap}
+@font-face{font-family:Man;src:url(/manrope.woff2);font-weight:200 800;font-display:swap}
+@font-face{font-family:Song;src:url(/song.woff2);font-weight:200 900;font-display:swap}
 *{box-sizing:border-box}html{--bg:#080f21;--surface:#101f3c;--deep:#203e70;--ink:#f4f8ff;--mint:#c2e0ff;--accent:#96bfea;--sub:#c1d2e9;--rule:#a8c8ed38;--silver-rule:#b4d4f762;--shade:#080f21e6;color-scheme:dark;accent-color:var(--mint);--pad:5vw;background:var(--bg);color:var(--ink);font:16px Man,"PingFang TC","Microsoft JhengHei",sans-serif;scroll-behavior:smooth}body,h1,h2,h3,p,dl,dd{margin:0}a,button{color:inherit;text-decoration:none;transition:color .25s,background .25s}button,input,select,textarea{font:inherit}button{background:none;border:0;padding:0;cursor:pointer}a:hover,button:hover{color:var(--mint)}:focus-visible{outline:3px solid var(--mint);outline-offset:4px}a,button,summary{touch-action:manipulation}
 header,nav,.tools,.actions,.social,.social a,.switch,.stage,.row,footer,#shorts,.caption,#filters,#ratios,.play,.button{display:flex;align-items:center;gap:clamp(15px,2vw,42px)}
 header,.row,.stage,footer,.caption{justify-content:space-between}header{position:absolute;z-index:5;width:100%;padding:18px var(--pad);background:linear-gradient(#080f21ad,transparent);font-weight:600;font-size:15px}
@@ -338,4 +338,69 @@ footer{background:var(--bg)}
  .study h3{margin-top:22px}
  .study{scroll-margin-top:215px}
  .studioAdvice{align-items:flex-start;flex-direction:column;gap:14px}
+}
+/* Selected work: one lead campaign and two widescreen companion pieces */
+@media(min-width:901px){
+ .featureWall{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:3.4vw}
+ .featureWall #feature0{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:4vw}
+ .featureWall #feature0 h3{font-size:clamp(23px,2.35vw,42px)}
+ .featureWall .triptych{aspect-ratio:27/16}
+ .featureWall .featureCopy p{max-width:49em}
+ .featureWall .frameLink{aspect-ratio:2.15}
+ .featureWall #feature1 .frameLink img{object-position:center 33%}
+}
+.shortStudy{padding-top:clamp(125px,11vw,200px)}
+.shortStudy h1{font-size:clamp(29px,4vw,65px);max-width:24em;text-wrap:balance;margin:16px 0}
+.shortStudy>p{max-width:54em}
+.shortStudy img{aspect-ratio:9/16;object-fit:cover}
+.shortStudy h3{font-size:clamp(18px,1.75vw,30px);margin-top:15px}
+.shortStudy .actions,.studioLinks{display:flex;gap:20px;flex-wrap:wrap;align-items:center;margin-top:32px}
+.studioLinks{padding:24px var(--pad);margin:0;gap:18px 3vw}
+.studioLinks p{margin:0;max-width:47em;flex:1 1 360px;font-size:16px}
+#ai-review .techNotes{margin:0}
+@media(max-width:700px){
+ .home .featureWork{padding-inline:0}
+ .featureWork>.row,.featureWork #featureTabs,.featureWall .featureCopy{padding-inline:var(--pad)}
+ .featureWall .triptych{aspect-ratio:27/16;gap:2px}
+ .featureWork #featureTabs button,#kinds button,#platforms button,#genres button,.featureCopy a,.deliveryLinks a,.studioLinks a,.home .hero .actions a{min-height:44px;display:inline-flex;align-items:center}
+ .home .hero .actions{row-gap:0}
+ #featureTabs button{padding:8px 0}
+ #menu{min-width:44px;min-height:44px;justify-content:center;align-content:center}
+ #motionToggle{width:44px;height:44px}
+ #contact input,#contact textarea,#contact select,#findWork{font-size:16px}
+ #contact .actions,.deliveryLinks{gap:10px 18px;flex-wrap:wrap}
+ #contact .mail{overflow-wrap:anywhere}
+ .shortStudy .shotStrip a{display:grid;grid-template-columns:34% 1fr;align-items:center;gap:10px 16px}
+ .shortStudy .shotStrip img{grid-row:1/3}
+ .shortStudy .shotStrip h3{align-self:end}
+ .shortStudy .shotStrip p{align-self:start;margin:0}
+ .home .heroText h1{white-space:normal}
+}
+@media(max-width:380px){
+ .home .hero .actions{gap:8px}
+ .home .hero .actions a{font-size:12px}
+ .home .heroText h1{font-size:7.7vw}
+ #studyTabs button{font-size:13px}
+}
+.shortStudy h1{line-height:1.36} @media(max-width:700px){.shortStudy h1{font-size:clamp(25px,7vw,29px);letter-spacing:0}}
+
+.routes{display:grid;position:static;gap:0;grid-template-columns:repeat(3,1fr);padding:0 var(--pad);border-bottom:1px solid var(--rule);background:var(--surface)}
+.routes a{display:flex;gap:1em;justify-content:center;align-items:center;min-height:72px;letter-spacing:.06em;font-size:clamp(15px,1.15vw,22px)}
+.routes a+a{border-left:1px solid var(--rule)}
+.routes span,.routes a:hover{color:var(--mint)}
+.pair37{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4vw}
+#concepts video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--bg);margin:16px 0 22px}
+#concepts h3{font:600 clamp(21px,2vw,40px)/1.45 Man,Song,serif;margin:8px 0}
+#concepts p,.client37 p{color:var(--sub);margin:8px 0 16px;max-width:52em}
+.client37{background:var(--surface)}
+.client37 article,#concepts{scroll-margin-top:90px}
+.client37 h2{font-size:clamp(24px,2.5vw,48px);line-height:1.35}
+.client37 .actions{flex-wrap:wrap;gap:12px 24px}
+.client37 a,#concepts a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:760px){
+ .routes{padding:0}
+ .routes a{min-height:55px;font-size:clamp(12px,3.45vw,15px);gap:4px;letter-spacing:0}
+ .pair37{grid-template-columns:1fr;gap:24px}
+ .client37 article+article{padding-top:28px;border-top:1px solid var(--rule)}
+ #concepts .row{flex-wrap:wrap;gap:0 16px}
 }
