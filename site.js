@@ -280,16 +280,55 @@ if($('#tide')&&!$('#desk')){
 if(document.querySelector('.routes')){
  const params=new URLSearchParams(location.search),sel=$('#contact select'),note=$('#contact textarea')
  const workshop=en?'Team / audience — \nNumber of attendees — \nPreferred date and duration — \nLocation or online — \nLearning goals — \nContact — ':'團隊與學員背景　\n人數　\n日期與時數　\n地點或線上　\n希望學會的內容　\n聯絡窗口　'
- const tender=en?'Project / agency — \nBid deadline — \nScope and roles — \nDeliverables — \nContact — ':'案名與機關　\n投標截止日　\n希望協作的項目　\n交付規格　\n聯絡窗口　'
- if(params.get('plan')==='tender' && !note.value){sel.selectedOptions[0].textContent=en?'Tender production':'標案影像協作';$('#procurement').open=true;note.value=tender}
+ const tender=en?'Project / agency — \nExisting assets — \nShoot / first cut / acceptance dates — \nDeliverables and AI restrictions — \nContact — ':'案名與機關　\n現有素材　\n拍攝、初剪與驗收日期　\n交件規格與 AI 限制　\n聯絡窗口　'
+ const tasks=all('#tenders input'),quote=$('#bidQuote')
+ const sync=()=>{
+  const checks=all('#choices input')
+  tasks.forEach((t,i)=>{if(checks[i])checks[i].checked=t.checked})
+  const count=tasks.filter(t=>t.checked).length
+  $('#bidCount').textContent=count?(en?count+' selected':'已選 '+count+' 項'):''
+ }
+ function prepare(){
+  if(sel.value!=='tender'){sel.value='tender';sel.dispatchEvent(new Event('change'))}
+  $('#procurement').open=true
+  if(!note.value)note.value=tender
+  sync()
+ }
+ tasks.forEach(t=>t.onchange=prepare)
+ quote.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return
+  e.preventDefault();prepare();location.hash='contact';$('#contact').scrollIntoView()
+ })
+ $('#choices').addEventListener('change',()=>{
+  if(sel.value!=='tender')return
+  all('#choices input').forEach((box,i)=>tasks[i].checked=box.checked);sync()
+ })
  function trainingFields(){
   const active=sel.value==='training'
   if(active&&!note.value)note.value=workshop
   if(!active&&note.value===workshop)note.value=''
-  if(sel.value!=='public'&&note.value===tender)note.value=''
+  if(sel.value!=='tender'&&note.value===tender)note.value=''
+  if(sel.value==='tender'){if(!note.value)note.value=tender;$('#procurement').open=true;sync()}
   $('#procurement').hidden=active
  }
  sel.addEventListener('change',trainingFields);trainingFields()
+ if(params.get('plan')==='tender')prepare()
  const clips=all('#concepts video')
  clips.forEach(v=>v.addEventListener('play',()=>clips.forEach(other=>{if(other!==v)other.pause()})))
+}
+
+if(document.querySelector('.routes')){
+ const selectSong=$('#contact select'),box=$('#contact textarea'),track=new URLSearchParams(location.search).get('track')
+ const types={theme:0,'film-song':1,lyrics:4}
+ const prompts=en?['Event, audience and theme','Film length and key scenes','Existing track, lyrics and intended platforms']:['活動名稱、對象與主題','影片秒數與關鍵畫面','歌曲、歌詞與使用平台']
+ let example=''
+ function showSong(){
+  if(selectSong.value!=='songs'){if(example&&box.value===example)box.value='';return}
+  if(!Object.hasOwn(types,track))return
+  const choice=all('#choices input')[types[track]]
+  if(choice)choice.checked=true
+  example=prompts[['theme','film-song','lyrics'].indexOf(track)]+(en?' — \nStyle — \nUsage term — \nContact — ':'　\n參考風格　\n使用期間　\n聯絡窗口　')
+  if(!box.value)box.value=example
+ }
+ showSong();selectSong.addEventListener('change',showSong)
 }

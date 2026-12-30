@@ -404,3 +404,58 @@ footer{background:var(--bg)}
  .client37 article+article{padding-top:28px;border-top:1px solid var(--rule)}
  #concepts .row{flex-wrap:wrap;gap:0 16px}
 }
+.moreConcept{margin-top:26px;padding-top:14px;border-top:1px solid var(--rule);text-align:right}.moreConcept a{color:var(--mint)}
+
+#songs .row{flex-wrap:wrap;gap:12px}
+.songRoutes{display:grid;grid-template-columns:repeat(3,1fr);margin-top:26px;gap:3vw}
+.songRoutes a{border-top:1px solid var(--silver-rule);padding:22px 0 0}
+.songRoutes strong{font:600 clamp(18px,1.6vw,30px)/1.5 Man,Song,serif;display:block}
+.songRoutes strong:after{content:' ↗';color:var(--accent);font:400 16px Man}
+.songRoutes span,.musicCases p,#lyrics p{color:var(--sub);line-height:1.8}
+.songRoutes span{display:block;margin-top:7px;font-size:14px}
+.musicCases article,#lyrics{scroll-margin-top:90px}
+.musicCases .pair37{margin-top:34px}
+.musicCases img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.musicCases [data-video] span{display:block;font-size:14px;margin:12px 0 24px;color:var(--mint)}
+.musicCases h3{font-size:clamp(22px,2vw,36px)}
+.musicCases .line,#lyrics .line{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:760px){.songRoutes{grid-template-columns:1fr;gap:18px}.songRoutes a{padding-top:16px}#songs h2{line-height:1.4}}
+.home .heroText .bidJump{display:inline-flex;min-height:44px;align-items:center;color:var(--mint);border-top:1px solid var(--silver-rule);margin-top:18px;font:600 clamp(14px,1.05vw,20px)/1.5 Man,sans-serif;letter-spacing:.05em}
+#tenders,#lyrics{scroll-margin-top:82px}
+#tenders .row,#tenders .actions,#lyrics .actions{flex-wrap:wrap;gap:8px 24px}
+#tenders h2,#lyrics h2{font-size:clamp(25px,3.1vw,60px);line-height:1.4}
+#tenders p,#bidCount{color:var(--sub);line-height:1.75}
+.bidGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);margin:26px 0}
+.bidGrid article{background:var(--bg);padding:0 1.6vw 8px}
+.bidGrid article:has(:checked){background:var(--surface);box-shadow:inset 0 2px var(--mint)}
+.bidGrid label{display:grid;grid-template-columns:20px 1fr;align-items:center;gap:8px 12px;padding:22px 0 0;cursor:pointer}
+.bidGrid label strong{font:600 clamp(18px,1.55vw,32px)/1.45 Man,Song,serif}
+.bidGrid label span{grid-column:2;color:var(--sub);font:500 clamp(14px,1vw,19px)/1.7 Man,sans-serif}
+.bidGrid input{width:18px;height:18px;accent-color:var(--mint);margin:0}
+.bidGrid a{margin-left:32px;font-size:14px;color:var(--mint)}
+.bidGrid a,#tenders .line{display:inline-flex;align-items:center;min-height:44px}
+#tenders details{margin-top:22px}
+#bidCount:empty{display:none}
+.poetLayout{display:grid;grid-template-columns:minmax(280px,390px) minmax(0,1fr);gap:6vw;align-items:center;max-width:1200px;margin:auto}
+.poetFilm iframe{display:block;width:100%;height:clamp(560px,76svh,750px);margin:0;aspect-ratio:auto;background:var(--surface)}
+#lyrics .actions{margin-top:12px}
+#lyrics p{margin:18px 0 26px}
+@media(max-width:850px){
+ .bidGrid{grid-template-columns:1fr 1fr}
+ .bidGrid article{padding:0 12px 4px}
+ .bidGrid label{padding-top:16px;gap:7px}
+ .bidGrid label span{grid-column:1/-1}
+ .bidGrid a{margin:0}
+ .bidGrid label strong{font-size:16px}
+ .home .heroText .bidJump{font-size:13px;margin-top:7px;letter-spacing:0}
+ .poetLayout{grid-template-columns:1fr;gap:20px}
+ .poetFilm{max-width:390px;width:100%;margin:auto}
+ .poetFilm iframe{height:min(720px,calc(155vw + 88px))}
+ #lyrics{padding-top:24px}
+}
+@media(max-width:700px){
+ .home:not(:has(#desk)) .hero{height:clamp(602px,81svh,810px)}
+ .home:not(:has(#desk)) .hero :is(#signature,#motion){top:26%}
+ #tenders .row{display:block}
+ #tenders .bidGrid{margin:18px 0}
+}

@@ -34,22 +34,25 @@
     "sha256": "75d04853254ad7bdee10f5fb6a290d56bbbc82b5965e4f81ebbd77ccd40e572e"
   },
   "en/index.html": {
-    "sha256": "ef1f59c0a194da56fb29dffd1143c892e1d955f8fe953da81e8ced55d276808a"
+    "sha256": "3ee3b2576b935178a4acda8cb9614e4e6ee2c710adf72fa563261a84432e7b3d"
   },
   "en/services/brand/index.html": {
-    "sha256": "c3f0b50f15555414eeb69309c9576da7d42772695fa450321a3e2eeab2070ca3"
+    "sha256": "3f5394771100de0d2502765b2e36e77d10f202162c01dcede7c56fff48a931e9"
   },
   "en/services/music/index.html": {
-    "sha256": "b473042344bff8b97b089625ab3285c39c7f32947471efb79e55e2fc09ecff1a"
+    "sha256": "e1d69c109246e57ec323ea7934f584c57039afce805af7a8585f013014d21319"
   },
   "en/services/public/index.html": {
-    "sha256": "b32e29753cf20ffc98023459b18d4a18dc26f1d6173dae9a98c54c05921e22b9"
+    "sha256": "ddf2562137faaf33928ae023a9858a407bd9a94dae12b0d7cb0cf7120a5d08cd"
   },
   "en/services/social/index.html": {
-    "sha256": "611c3962da2215c2bef6badac0f065f7f8a46889f2325458565f35c80038a147"
+    "sha256": "221a9573070daccf7c7c3148fcd283c9504222a112e3b9018c49f836eadb0c49"
+  },
+  "en/services/songs/index.html": {
+    "sha256": "e83c0e89e64950e37f841cd700efc0e315530cc9cef312e461408e7a782ac560"
   },
   "en/services/technology/index.html": {
-    "sha256": "3629d301b25817e0aae51331a0993bc4aff3fb3f9c6d43702521a88dc0e71155"
+    "sha256": "2c8ffd7e35355f44ab0f0948d0f6a256b47d0e9d49a168c918595f09d04a4a76"
   },
   "en/work/ai-shorts/index.html": {
     "sha256": "ae1c30ba6aa4ccc31d52d36726c4dedc3182b800c7c658497a0c3ac4daa1743a"
@@ -100,7 +103,7 @@
     "sha256": "f19e43237a7b0c100621f9fe41832a80c5bd0a2fd139543c6232b4560b6f091d"
   },
   "en/works/index.html": {
-    "sha256": "d0021fe1dff94a794f56fbddc4de22efe2d14ede6034b19060211d4b99322d29"
+    "sha256": "ee6153fd6f840f0d4a9c587ccd8b8e49c29f4e2c88609b5c695dce3103f29911"
   },
   "fei-bike.png": {
     "etag": "\"b39351cba855cd9b9abb7707ed45ddc2\"",
@@ -123,7 +126,7 @@
     "sha256": "8220feea31e97f23a292a43f5e98ea3ac9cbf5236be068c6b3174edb14990aaf"
   },
   "index.html": {
-    "sha256": "3a851c71ea1886046e994b25707922a6160ad6989a8ebb7091b8211c458a0e69"
+    "sha256": "5667d2855a9b0043fe5733fdfbddcfc0bd289d6865e49f546bf90d5c3fee121c"
   },
   "island.png": {
     "etag": "\"574b1a3bed7d213a60151c4bc55c105f\"",
@@ -173,19 +176,22 @@
     "sha256": "d412a03b503bc84827f5491e075cd7061e8eb7bdb91a6738ef5bf4db354ef41a"
   },
   "services/brand/index.html": {
-    "sha256": "231d281d01809033f73c7fb90cbc13297e4c799245eda778064d448d433720d4"
+    "sha256": "19d92e0ee768b3f351e9cc7ac146e0e09b434cc91c1797217f05b4126a2788e8"
   },
   "services/music/index.html": {
-    "sha256": "b62c3b7a5e826e948eac4518a248ae18e4ffa3e2ade52ae9173c03ff4688088f"
+    "sha256": "f7f9666aa690d1a411647900e9f6c0b02405a3adfd1cc98269816ffe841d0957"
   },
   "services/public/index.html": {
-    "sha256": "b0dcd0639bca8cf40666dad54145aa250181f49d81c3c7243e8421e26124eec4"
+    "sha256": "201575054a8a81848e15c04c050f16e1b1bfceeecf961ab9bf393b56386a5a41"
   },
   "services/social/index.html": {
-    "sha256": "ac49c61896f2f5152301e3a1cbd2e067abf3e0f09590b363c2790e4a85e0c08f"
+    "sha256": "02e732a4ceec006972e2bf7e13c23584c60276029622a523c640fe091e37d15b"
+  },
+  "services/songs/index.html": {
+    "sha256": "4b6f137535ccc4de3764fb4102737f149beaacfc1b6a3145928fabca20d7a92c"
   },
   "services/technology/index.html": {
-    "sha256": "d7f6da6bbb259399dcb8252c30b0dead0a8df265338e9184da11e3e2688dc4d9"
+    "sha256": "93a4917fc5d8345f2cb9e2dc1ae283337d4811b6f42480cf3e648d493e08edc6"
   },
   "shows/1-NYYPKji-c.jpg": {
     "etag": "\"59caec3d42b53aaa58f0c71062509dc8\"",
@@ -212,10 +218,10 @@
     "sha256": "009736d1aa39f4aeb670926e9f5b8767c3ec5bd940ec69bce188e36c081bfa07"
   },
   "site.js": {
-    "sha256": "067fa078e46d2de18085cac72fc975b19341855b8488ed3c73a6a7ec081e6705"
+    "sha256": "d3bbf01d593006744dbd1deee05a42debf2b95d1d7273981c16232270ad176cb"
   },
   "sitemap.xml": {
-    "sha256": "fccf2fc8686e217f919a63af97a0382a9b246cf5be9f70212e01096f290f328b"
+    "sha256": "48f62d4c09ccfd80a1f38b284b0ff180cc4ad752ba6e224d45cd15a3e0b09712"
   },
   "song.woff2": {
     "etag": "\"003a2abfdfacd8722c41ca6fc3ba9293\"",
@@ -318,7 +324,7 @@
     "sha256": "03fa7bb2e8eaea10b369e0339b08280623994c6f5e51f40563ebeef7dfd79a87"
   },
   "style.css": {
-    "sha256": "cf2667172fef9e38f830f6cd9486b2c6542152c2f0fd76addee721ce052dc8c8"
+    "sha256": "324fe84ccd69e1e7c719f8ed219bab787ea39b211f9cdbf0335c0f033a82f82c"
   },
   "work/ai-shorts/index.html": {
     "sha256": "2facb8f84dc7c0842cdf658696fb0b8cd43fa2cfb9863339a0db6c5f2964a80a"
@@ -369,6 +375,6 @@
     "sha256": "5fa41795779672b12eea73495947549fc672d44a5b12353cd14a8d70d3c8864a"
   },
   "works/index.html": {
-    "sha256": "15d50696689386c60e66b100a03fd07cf2596aa1f82df54bcbd06cb30da9911a"
+    "sha256": "8d73621b42398a36d1e71414e48d4b5749370d12db275480fe17f8777b529c66"
   }
 }
