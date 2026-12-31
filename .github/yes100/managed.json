@@ -34,10 +34,13 @@
     "sha256": "75d04853254ad7bdee10f5fb6a290d56bbbc82b5965e4f81ebbd77ccd40e572e"
   },
   "en/index.html": {
-    "sha256": "3ee3b2576b935178a4acda8cb9614e4e6ee2c710adf72fa563261a84432e7b3d"
+    "sha256": "822dd7aeca24501b9e3777682b2fbcc04a0325461c8a71f375ca8d54dd1e7ed3"
   },
   "en/services/brand/index.html": {
     "sha256": "3f5394771100de0d2502765b2e36e77d10f202162c01dcede7c56fff48a931e9"
+  },
+  "en/services/editing/index.html": {
+    "sha256": "6be7cb5e08148bb4f8c292db6ffea2a2e80d2694ca7a4b2e96475d31cef29c79"
   },
   "en/services/music/index.html": {
     "sha256": "e1d69c109246e57ec323ea7934f584c57039afce805af7a8585f013014d21319"
@@ -53,6 +56,9 @@
   },
   "en/services/technology/index.html": {
     "sha256": "2c8ffd7e35355f44ab0f0948d0f6a256b47d0e9d49a168c918595f09d04a4a76"
+  },
+  "en/services/vfx/index.html": {
+    "sha256": "b9b69fa129e38af39acd0475cd1d1f26f429a25fe6d5fc87416e8ba33e60a7b1"
   },
   "en/work/ai-shorts/index.html": {
     "sha256": "ae1c30ba6aa4ccc31d52d36726c4dedc3182b800c7c658497a0c3ac4daa1743a"
@@ -126,7 +132,7 @@
     "sha256": "8220feea31e97f23a292a43f5e98ea3ac9cbf5236be068c6b3174edb14990aaf"
   },
   "index.html": {
-    "sha256": "5667d2855a9b0043fe5733fdfbddcfc0bd289d6865e49f546bf90d5c3fee121c"
+    "sha256": "da21d57740cadefc42446513d3adbd15b900007ebbc75963e11d0e9d081c23db"
   },
   "island.png": {
     "etag": "\"574b1a3bed7d213a60151c4bc55c105f\"",
@@ -178,6 +184,9 @@
   "services/brand/index.html": {
     "sha256": "19d92e0ee768b3f351e9cc7ac146e0e09b434cc91c1797217f05b4126a2788e8"
   },
+  "services/editing/index.html": {
+    "sha256": "9976f944ad8c2ebed4e64275fa395292759ca060a4b68a4d8a3a70a71bc4b53a"
+  },
   "services/music/index.html": {
     "sha256": "f7f9666aa690d1a411647900e9f6c0b02405a3adfd1cc98269816ffe841d0957"
   },
@@ -192,6 +201,9 @@
   },
   "services/technology/index.html": {
     "sha256": "93a4917fc5d8345f2cb9e2dc1ae283337d4811b6f42480cf3e648d493e08edc6"
+  },
+  "services/vfx/index.html": {
+    "sha256": "dae05f039ca869d2fe64fd9414188267f5e1f3aba07202188429771ff598a447"
   },
   "shows/1-NYYPKji-c.jpg": {
     "etag": "\"59caec3d42b53aaa58f0c71062509dc8\"",
@@ -218,10 +230,10 @@
     "sha256": "009736d1aa39f4aeb670926e9f5b8767c3ec5bd940ec69bce188e36c081bfa07"
   },
   "site.js": {
-    "sha256": "d3bbf01d593006744dbd1deee05a42debf2b95d1d7273981c16232270ad176cb"
+    "sha256": "239bdc0f9955349136c7d47893e890f0482947214c00f68fdf28bfb5704818dc"
   },
   "sitemap.xml": {
-    "sha256": "48f62d4c09ccfd80a1f38b284b0ff180cc4ad752ba6e224d45cd15a3e0b09712"
+    "sha256": "ab4106e2202371aa5b552997bb9ef23676647fa009a744075d623928b5202821"
   },
   "song.woff2": {
     "etag": "\"003a2abfdfacd8722c41ca6fc3ba9293\"",
@@ -324,7 +336,7 @@
     "sha256": "03fa7bb2e8eaea10b369e0339b08280623994c6f5e51f40563ebeef7dfd79a87"
   },
   "style.css": {
-    "sha256": "324fe84ccd69e1e7c719f8ed219bab787ea39b211f9cdbf0335c0f033a82f82c"
+    "sha256": "0066927ac050a88a3f728477351f7013e6701fb0b8c172b62022e31ff6fa740f"
   },
   "work/ai-shorts/index.html": {
     "sha256": "2facb8f84dc7c0842cdf658696fb0b8cd43fa2cfb9863339a0db6c5f2964a80a"

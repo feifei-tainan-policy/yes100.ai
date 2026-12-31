@@ -66,7 +66,7 @@ if($('.hero')){
  service.onchange=offerFields;offerFields()
  const brief=()=>[...form.querySelectorAll('select,fieldset,input:not([type=checkbox]),textarea')].filter(e=>!e.hidden&&!e.closest('[hidden]')&&(!e.closest('#procurement')||e.value.trim())).map(el=>{
   const label=el.tagName==='FIELDSET'?el.querySelector('legend').textContent:el.parentNode.firstChild.textContent
-  const value=el===service?service.selectedOptions[0].textContent:el.tagName==='FIELDSET'?all('#choices input:checked').map(t=>t.value).join(en?', ':'、'):el.value.trim()
+  const value=el===service?service.selectedOptions[0].textContent:el.tagName==='FIELDSET'?[...el.querySelectorAll('input:checked')].map(t=>t.value).join(en?', ':'、'):el.value.trim()
   return label+' — '+(value||(en?'To discuss':'待討論'))
  }).join('\n')
  $('#savebrief').onclick=()=>{
@@ -295,15 +295,16 @@ if(document.querySelector('.routes')){
   sync()
  }
  tasks.forEach(t=>t.onchange=prepare)
- quote.addEventListener('click',e=>{
+ for(const link of [quote,$('#termsLink')])link.addEventListener('click',e=>{
   if(e.ctrlKey||e.metaKey||e.shiftKey)return
-  e.preventDefault();prepare();location.hash='contact';$('#contact').scrollIntoView()
+  e.preventDefault();prepare();const dest=link===quote?'contact':'priorities';location.hash=dest;$('#'+dest).scrollIntoView()
  })
  $('#choices').addEventListener('change',()=>{
   if(sel.value!=='tender')return
   all('#choices input').forEach((box,i)=>tasks[i].checked=box.checked);sync()
  })
  function trainingFields(){
+  $('#priorities').hidden=sel.value!=='tender'
   const active=sel.value==='training'
   if(active&&!note.value)note.value=workshop
   if(!active&&note.value===workshop)note.value=''

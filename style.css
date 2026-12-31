@@ -459,3 +459,20 @@ footer{background:var(--bg)}
  #tenders .row{display:block}
  #tenders .bidGrid{margin:18px 0}
 }
+
+/* Supplier handoff */
+@media(min-width:1050px){.bidGrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:851px) and (max-width:1049px){.bidGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#safeguards,#priorities{scroll-margin-top:100px}
+#safeguards{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:7vw;margin-top:clamp(32px,4vw,80px);padding:clamp(24px,3.6vw,70px);background:var(--surface);border-top:1px solid var(--silver-rule)}
+#safeguards h3{font:600 clamp(24px,2.4vw,44px)/1.45 Man,Song,serif;margin:12px 0}
+#tenders #safeguards details{margin:0;border-bottom:1px solid var(--rule)}
+#safeguards summary{padding:14px 0;font-size:clamp(16px,1.15vw,20px);line-height:1.55}
+#safeguards details p{margin:0 0 18px}
+#safeguards details[open] summary,.termsJump{color:var(--mint)}
+#priorities{min-width:0}
+#priorities div{display:grid;gap:6px}
+#priorities label{display:flex;align-items:center;gap:12px;min-height:46px;cursor:pointer;padding:10px 12px;margin:0;font:500 15px/1.55 Man,sans-serif;border:1px solid var(--rule)}
+#priorities input{margin:0;width:18px;height:18px;flex:none;accent-color:var(--mint)}
+#priorities label:has(:checked){border-color:var(--mint);color:var(--ink);background:var(--deep)}
+@media(max-width:760px){#safeguards{grid-template-columns:1fr;gap:12px;padding:22px 16px}#safeguards p{font-size:15px}#tenders .termsJump{font-size:14px}.home .heroText p{letter-spacing:0}}
